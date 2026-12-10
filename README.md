@@ -5,13 +5,13 @@ Static, mobile-first application launcher for Swift English School. Deployment t
 ## Deployment
 
 1. In repository Settings → Pages, select **Deploy from a branch**, `main`, `/(root)`, then Save.
-2. Check the Pages build and open the site on a phone. Confirm all four application links, installation and the report sign-in flow.
+2. Check the Pages build and open the site on a phone. Confirm two application links on mobile and three on desktop, installation and the report sign-in flow.
 
 No framework, build command, credentials, API key, service worker or backend is needed. The PWA manifest provides install metadata; installation depends on browser support and HTTPS. There is no deliberate offline caching or personal data collection. App links navigate normally, so separate apps may open in a browser rather than remain in the standalone portal window. No single sign-on is implemented.
 
 ## Link and access policy
 
-Teacher-facing destinations were selected from the existing public `timetable`, `reports-v3`, `resources`, and `classroom` repositories. GitHub Pages builds for each were verified successful on 10 December 2026; independent direct HTTP access could not be verified in the session. `reports-v3` is the current report app, not the legacy `reports` repository. Private repository URLs and administrative links are deliberately excluded until role-based access and intended audience have been confirmed. A public static launcher is not an authentication boundary. Do not place staff/student information, secrets or restricted content in it.
+Teacher-facing destinations were selected from the existing public `timetable`, `reports-v3`, and `classroom` repositories. Mobile layouts show only timetable and reports; desktop layouts also show Classroom and the administration notice. Teacher Library is excluded on every device. The layout switches at 767 CSS pixels or on touch-first screens up to 1024 CSS pixels. GitHub Pages builds for the linked apps were verified successful on 10 December 2026; independent direct HTTP access could not be verified in the session. `reports-v3` is the current report app, not the legacy `reports` repository. Private repository URLs and administrative links are deliberately excluded until role-based access and intended audience have been confirmed. A public static launcher is not an authentication boundary. Do not place staff/student information, secrets or restricted content in it.
 
 ## Maintenance
 

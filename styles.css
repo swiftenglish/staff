@@ -4,12 +4,10 @@ html{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,san
 body{margin:0}
 .shell{max-width:1060px;margin:0 auto;padding-inline:28px}
 .top{background:white;border-bottom:1px solid var(--line);border-top:3px solid var(--red)}
-.top-inner{min-height:84px;display:flex;align-items:center}
-.identity{display:flex;align-items:center;gap:13px}
-.logo{background:var(--navy);color:white;border-radius:12px;width:62px;height:52px;display:grid;place-content:center;font-size:23px;font-weight:800;letter-spacing:-1.6px;position:relative;padding-right:4px;flex-shrink:0}
-.logo span{position:absolute;color:#e3a097;right:7px;bottom:7px;font-size:23px}
+.top-inner{min-height:84px;display:flex;align-items:center;padding-block:8px}
+.identity{display:flex;align-items:center;gap:18px}
+.logo{display:block;width:96px;height:auto;flex-shrink:0}
 .identity-text{display:flex;flex-direction:column;line-height:1.4}
-.identity-text span{font-size:10px;font-weight:700;letter-spacing:1.1px;color:var(--muted)}
 .identity-text h1{font-size:23px;letter-spacing:-.7px;color:var(--navy);margin:0}
 .tools-section{padding-top:32px}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
@@ -38,8 +36,8 @@ footer{margin-top:24px!important;padding-bottom:24px;text-align:center;color:var
  .shell{padding-inline:16px}
  .top-inner{min-height:70px}
  .identity-text h1{font-size:20px}
- .logo{width:55px;height:46px;font-size:20px}
- .logo span{right:6px;bottom:5px}
+ .logo{width:76px;height:auto}
+ .identity{gap:12px}
  .tools-section{padding-top:20px}
  .tools{grid-template-columns:1fr;gap:10px}
  .tool{flex-direction:row;justify-content:flex-start;text-align:left;min-height:80px;padding:16px;gap:15px}

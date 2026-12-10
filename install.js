@@ -17,9 +17,9 @@
     button.disabled = busy;
     help.hidden = !!pending;
     if (ios) help.textContent = 'Open this page in Safari, tap Share, then Add to Home Screen. Enable Open as Web App if offered.';
-    else if (embedded) help.textContent = 'Open this page in Chrome or Edge from the browser menu, then select Install app or Add to Home screen.';
+    else if (embedded) help.textContent = 'Open in Chrome or Edge, then select Install app or Add to Home screen.';
     else if (android) help.textContent = 'In Chrome, open the ⋮ menu, then select Add to Home screen and Install if offered.';
-    else help.textContent = 'In Chrome or Edge, use the install icon in the address bar or the browser’s app installation menu. You can also keep using the website.';
+    else help.textContent = 'In Chrome or Edge, use the install icon in the address bar or the browser’s app menu.';
   }
   window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); pending = event; render(); });
   window.addEventListener('appinstalled', () => { installed = true; pending = null; render(); });

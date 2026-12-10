@@ -1,1 +1,18 @@
-# staff
+# Swift Staff Portal
+
+Static, mobile-first application launcher for Swift English School. Deployment target: `https://swiftenglish.github.io/staff/`.
+
+## Deployment
+
+1. In repository Settings → Pages, select **Deploy from a branch**, `main`, `/(root)`, then Save.
+2. Check the Pages build and open the site on a phone. Confirm all four application links, installation and the report sign-in flow.
+
+No framework, build command, credentials, API key, service worker or backend is needed. The PWA manifest provides install metadata; installation depends on browser support and HTTPS. There is no deliberate offline caching or personal data collection. App links navigate normally, so separate apps may open in a browser rather than remain in the standalone portal window. No single sign-on is implemented.
+
+## Link and access policy
+
+Teacher-facing destinations were selected from the existing public `timetable`, `reports-v3`, `resources`, and `classroom` repositories. GitHub Pages builds for each were verified successful on 10 December 2026; independent direct HTTP access could not be verified in the session. `reports-v3` is the current report app, not the legacy `reports` repository. Private repository URLs and administrative links are deliberately excluded until role-based access and intended audience have been confirmed. A public static launcher is not an authentication boundary. Do not place staff/student information, secrets or restricted content in it.
+
+## Maintenance
+
+Change links and the reporting date in `index.html`. The 12 January 2027 date is the default report date, not a submission deadline. Remove or update this announcement for the next reporting period. The text-based Swift wordmark and app icons are provisional, not the official school logo. Replace them with approved logo assets if needed. No existing Swift apps need to be changed.

@@ -16,3 +16,5 @@ Teacher-facing destinations were selected from the existing public `timetable`, 
 ## Maintenance
 
 Change links and the reporting date in `index.html`. The 12 January 2027 date is the default report date, not a submission deadline. Update the date in the Progress reports card for the next reporting period. The header uses the official Swift English School logo from the existing reports app, matching the supplied school logo. The favicon and 180, 192 and 512 px app icons use the supplied navy square logo; the header retains the white-background school logo. No existing Swift apps need to be changed.
+
+The homepage includes a Google web search form. Search terms are sent to Google only on submission; the portal does not collect or store them. Results open in a separate browsing context, subject to browser behaviour. Staff should not search for confidential student information.

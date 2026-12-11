@@ -49,7 +49,7 @@ footer{margin-top:24px!important;padding-bottom:24px;text-align:center;color:var
 
 .google-search{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:6px 6px 6px 15px;margin-top:24px;min-height:54px}
 .google-search:focus-within{border-color:#457caa;box-shadow:0 0 0 2px #457caa20}
-.search-icon{width:21px;height:21px;flex:0 0 21px;fill:none;stroke:var(--muted);stroke-width:1.75;stroke-linecap:round}
+.google-mark{display:block;width:24px;height:24px;flex:0 0 24px}
 .google-search input{flex:1;min-width:0;width:100%;border:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;padding:7px 0;outline:none}
 .google-search input::placeholder{color:var(--muted);opacity:1}
 .google-search .search-submit{margin:0;width:auto;min-height:44px;flex-shrink:0;justify-content:center;padding-inline:20px}

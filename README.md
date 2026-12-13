@@ -18,3 +18,7 @@ Teacher-facing destinations were selected from the existing public `timetable`, 
 Change application links in `index.html`. Update the default report date only in `reports-v3/index.html` (the `input#date[type=date]` value). The portal reads that public same-origin HTML with credentials omitted, using an inert template, and hides the date if the source cannot be read or is invalid. The report date is not a submission deadline. The header uses the official Swift English School logo from the existing reports app, matching the supplied school logo. The favicon and 180, 192 and 512 px app icons use the supplied navy square logo; the header retains the white-background school logo. The reports app's public date input is the source of truth; no changes to authentication or other existing app functionality are needed.
 
 The homepage includes a Google web search form. Search terms are trimmed before submission, and whitespace-only terms are rejected. Search terms are sent to Google only on submission; the portal does not collect or store them. Results open in a separate browsing context, subject to browser behaviour. Staff should not search for confidential student information.
+
+## Design assets
+
+Montserrat is self-hosted as two Latin WOFF2 files (400 and 600), with system-font fallback and font-display: swap. Source: Fontsource font-files, commit `5e05ecd594775567f5a3e01556b69fcbb912baa2`, `fonts/google/montserrat/`. The SIL Open Font License is included at `fonts/LICENSE.txt`. No external font requests are required.

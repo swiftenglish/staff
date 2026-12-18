@@ -30,3 +30,7 @@ The teaching application links remain native anchors. The date request never blo
 ## Final interface polish
 
 Application icons use the existing navy outline artwork without decorative tiles. Primary links and search controls have distinct active and keyboard-focus states. Search control boundaries use a shared high-contrast border token. The Reports link keeps a stable accessible name and associates its dynamic date status as a description. No application destinations, device visibility rules, report-date logic or installation logic have changed in this pass.
+
+## Branded masthead
+
+The navy masthead contains the unchanged official school logo on a white plaque and a self-contained, decorative `conversation.svg` graphic using the existing Swift palette. The graphic is hidden on compact/touch-first layouts. Application links use left-aligned text, existing outline icons and a consistent chevron affordance. No additional libraries, third-party asset requests or application behaviour changes are required.

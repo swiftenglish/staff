@@ -1,7 +1,7 @@
 /* Montserrat (SIL OFL 1.1); see fonts/LICENSE.txt. */
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-400-normal.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-600-normal.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
-:root{color-scheme:light;--navy:#162d59;--navy2:#233f6d;--red:#b74b3d;--ink:#243447;--muted:#586778;--line:#dce3e9;--surface:#fff;--bg:#f4f6f8;--soft:#ecf1f6}
+:root{color-scheme:light;--navy:#162d59;--navy2:#233f6d;--red:#b74b3d;--ink:#243447;--muted:#586778;--line:#dce3e9;--surface:#fff;--bg:#f4f6f8;--soft:#ecf1f6;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px}
 *{box-sizing:border-box}
 html{font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55;background:var(--bg);color:var(--ink)}
 body{margin:0}
@@ -12,8 +12,8 @@ body{margin:0}
 .logo{display:block;width:88px;height:auto;flex-shrink:0}
 .identity-text{display:flex;flex-direction:column;line-height:1.4}
 .identity-text h1{font-size:23px;font-weight:600;letter-spacing:-.45px;color:var(--navy);margin:0}
-.tools-section{padding-top:32px}
-.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.tools-section{padding-top:var(--space-6)}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-3)}
 .tool{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:10px;padding:18px 14px;border-radius:8px;border:1px solid #c9d3dd;background:var(--surface);text-decoration:none;color:var(--navy);min-height:136px;transition:border-color .15s,background .15s}
 .tool:hover{border-color:#728ca9;background:#f8fafc}
 .tile-icon{background:var(--soft);border-radius:8px;color:var(--navy);height:46px;width:46px;display:grid;place-items:center}
@@ -42,8 +42,8 @@ footer{margin-top:24px!important;padding-bottom:24px;text-align:center;color:var
  .identity-text h1{font-size:20px}
  .logo{width:76px;height:auto}
  .identity{gap:12px}
- .tools-section{padding-top:20px}
- .tools{grid-template-columns:1fr;gap:10px}
+ .tools-section{padding-top:var(--space-4)}
+ .tools{grid-template-columns:1fr;gap:var(--space-2)}
  .tool{flex-direction:row;justify-content:flex-start;text-align:left;min-height:80px;padding:16px;gap:15px}
  .tile-icon{width:44px;height:44px;flex:0 0 44px}
  .tool h2{font-size:16px}
@@ -51,17 +51,19 @@ footer{margin-top:24px!important;padding-bottom:24px;text-align:center;color:var
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
-.google-search{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 5px 5px 14px;margin-top:22px;min-height:54px}
-.google-search:focus-within{border-color:#245e94;outline:2px solid #245e94;outline-offset:2px}
+.search-section{width:100%;max-width:calc((200% - var(--space-3))/3);margin-top:var(--space-6)}
+.google-search{display:flex;align-items:center;gap:var(--space-3);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:5px 5px 5px 12px;min-height:54px}
+.search-privacy{margin:var(--space-2) 0 0;color:var(--muted);font-size:12px;line-height:1.55}
+.google-search:focus-within{border-color:#245e94}
 .google-mark{display:block;width:24px;height:24px;flex:0 0 24px}
 .google-search input{flex:1;min-width:0;width:100%;border:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;padding:7px 2px;outline:none;border-radius:3px}
 .google-search input:focus-visible{outline:2px solid #245e94;outline-offset:1px}
 .google-search input::placeholder{color:var(--muted);opacity:1}
-.google-search .search-submit{margin:0;width:auto;min-height:44px;flex-shrink:0;justify-content:center;padding-inline:20px}
+.google-search .search-submit{margin:0;width:auto;min-height:44px;flex-shrink:0;justify-content:center;padding-inline:16px;background:var(--surface);color:var(--navy);border:1px solid #aebdcd}
+.google-search .search-submit:hover{background:var(--soft);border-color:#728ca9}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.google-search+.tools-section{padding-top:20px}
 @media (max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
- .google-search{margin-top:16px;gap:8px;padding-left:12px}
- .google-search .search-submit{padding-inline:13px}
- .google-search+.tools-section{padding-top:12px}
+ .search-section{max-width:none;margin-top:var(--space-4)}
+ .google-search{gap:var(--space-2)}
+ .google-search .search-submit{padding-inline:12px}
 }

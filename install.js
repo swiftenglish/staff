@@ -16,12 +16,13 @@
     button.hidden = !pending;
     button.disabled = busy;
     help.hidden = !!pending;
-    if (ios) help.textContent = 'Open this page in Safari, tap Share, then Add to Home Screen. Enable Open as Web App if offered.';
+    if (ios && embedded) help.textContent = 'Open this page in Safari outside this app. Then tap Share, Add to Home Screen, and enable Open as Web App if offered.';
+    else if (ios) help.textContent = 'In Safari, tap Share, then Add to Home Screen. Enable Open as Web App if offered. If you are using another browser, open this page in Safari.';
     else if (embedded) help.textContent = 'Open in Chrome or Edge, then select Install app or Add to Home screen.';
     else if (android) help.textContent = 'In Chrome, open the ⋮ menu, then select Add to Home screen and Install if offered.';
-    else help.textContent = 'In Chrome or Edge, use the install icon in the address bar or the browser’s app menu.';
+    else help.textContent = 'Use your browser’s install option if available. In Chrome or Edge, look in the address bar or app menu.';
   }
-  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); pending = event; render(); });
+  window.addEventListener('beforeinstallprompt', event => { event.preventDefault(); if (installed || standalone.matches || navigator.standalone === true) return; pending = event; render(); });
   window.addEventListener('appinstalled', () => { installed = true; pending = null; render(); });
   if (standalone.addEventListener) standalone.addEventListener('change', render);
   else if (standalone.addListener) standalone.addListener(render);

@@ -17,12 +17,28 @@
   const label = document.getElementById('reportDate');
   const fallback = label.textContent;
   const deadlineMs = 5000;
+  // Do not compete with the critical page assets. Never wait indefinitely for load.
+  function waitForCriticalAssets() {
+    if (document.readyState === 'complete') return Promise.resolve();
+    return new Promise(resolve => {
+      let timer;
+      function ready() {
+        window.removeEventListener('load', ready);
+        clearTimeout(timer);
+        resolve();
+      }
+      window.addEventListener('load', ready, { once: true });
+      timer = setTimeout(ready, 800);
+    });
+  }
   async function loadReportDate() {
     let timer;
     let controller;
     try {
       const url = new URL(link.href);
       if (url.origin !== window.location.origin) return;
+      label.textContent = 'Checking default date…';
+      await waitForCriticalAssets();
       if (typeof AbortController === 'function') controller = new AbortController();
       const deadline = new Promise((_, reject) => {
         timer = setTimeout(() => {
@@ -36,12 +52,12 @@
           credentials: 'omit',
           cache: 'no-cache',
           redirect: 'error',
+          priority: 'low',
           ...(controller ? { signal: controller.signal } : {})
         });
         if (!response.ok) throw new Error('Report date unavailable');
         return response.text();
       };
-      label.textContent = 'Checking default date…';
       const source = await Promise.race([request(), deadline]);
       const template = document.createElement('template');
       template.innerHTML = source;

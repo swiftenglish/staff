@@ -46,3 +46,7 @@ On desktop, Timetable and Progress reports occupy two stacked launchers beside t
 ## Taste 2.6 refinement
 
 Applied the published `design-taste-frontend` guidelines (Taste Skill v2.6.0) to this existing task-focused portal: reduce ornamental navigation, keep the heading and actions close, and group the launchers as one workspace surface. The compact masthead retains the animated dialogue SVG and existing theme preferences. Desktop retains the asymmetric layout; mobile keeps its original two destinations. No upstream scripts or dependencies are installed. Source: https://github.com/Leonxlnx/taste-skill/blob/v2.6.0/skills/taste-skill/SKILL.md
+
+## Performance
+
+The theme bootstrap is inlined in the HTML head so the saved appearance can be resolved without a separate parser-blocking request. Keep the existing theme.js file for older cached HTML; the inline script is the current implementation. The 600-weight self-hosted Montserrat font is preloaded. Space for the theme control is reserved when the bootstrap runs, and the report status has a two-line minimum height at widths up to 360 CSS pixels. The report-date fetch waits for the page load event or at most 800 ms, whichever is first, and requests low network priority where supported. The existing five-second request deadline, origin restriction, credential omission and HTML source of truth are retained. The whole Reports HTML is still fetched once; no duplicate date or additional backend is introduced. No service worker, analytics or new dependencies are added.

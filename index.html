@@ -11,10 +11,58 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="swift-blue-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="swift-blue-180.png">
-  <script src="theme.js?v=1"></script>
-  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="preload" href="fonts/montserrat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+(() => {
+  'use strict';
+  const key = 'swift-staff-theme';
+  const valid = value => ['system', 'light', 'dark'].includes(value);
+  let media;
+  try { media = window.matchMedia('(prefers-color-scheme: dark)'); } catch (_) {}
+  let preference = 'system';
+  try {
+    const saved = window.localStorage.getItem(key);
+    if (valid(saved)) preference = saved;
+  } catch (_) { /* A blocked storage API must not disable appearance controls. */ }
+  let select;
+  function apply() {
+    const resolved = preference === 'system' ? (media && media.matches ? 'dark' : 'light') : preference;
+    document.documentElement.setAttribute('data-theme', resolved);
+    if (select) select.value = preference;
+  }
+  apply();
+  function initialise() {
+    select = document.getElementById('themeSelect');
+    const control = document.getElementById('themeControl');
+    if (!select || !control) return;
+    apply();
+    select.addEventListener('change', () => {
+      if (!valid(select.value)) { apply(); return; }
+      preference = select.value;
+      apply();
+      try { window.localStorage.setItem(key, preference); } catch (_) {}
+    });
+    control.hidden = false;
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialise, {once: true});
+  else initialise();
+  if (media) {
+    const change = () => { if (preference === 'system') apply(); };
+    if (media.addEventListener) media.addEventListener('change', change);
+    else if (media.addListener) media.addListener(change);
+  }
+  window.addEventListener('storage', event => {
+    if (event.key !== key && event.key !== null) return;
+    // Ignore sessionStorage and unrelated storage areas.
+    try { if (event.storageArea && event.storageArea !== window.localStorage) return; } catch (_) { return; }
+    preference = valid(event.newValue) ? event.newValue : 'system';
+    apply();
+  });
+})();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=17">
   <script src="install.js?v=5" defer></script>
-  <script src="portal.js?v=2" defer></script>
+  <script src="portal.js?v=3" defer></script>
 </head>
 <body>
   <header class="top">

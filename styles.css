@@ -56,6 +56,8 @@ button:hover:not(:disabled){background:var(--primary-hover)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .tool:focus-visible{outline-offset:-4px}
 [hidden]{display:none!important}
+/* Reserve the theme control's space before DOMContentLoaded; without JS it stays hidden. */
+:root[data-theme] .theme-control[hidden]{display:flex!important;visibility:hidden}
 footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:left;color:var(--muted);font-size:12px}
 @media (max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
  .desktop-only{display:none!important}
@@ -118,3 +120,6 @@ footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:
 @media (prefers-reduced-motion:reduce){.signature-dialogue{animation:none}}
 
 @media (min-width:768px) and (max-width:940px){.masthead-art{display:none}}
+
+/* A two-line date status prevents narrow-screen launcher and search reflow. */
+@media (max-width:360px){.report-date{min-block-size:2.8em}}

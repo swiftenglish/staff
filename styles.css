@@ -38,7 +38,7 @@ button:hover:not(:disabled){background:var(--navy2)}
 #installApp:active:not(:disabled){background:var(--ink)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 [hidden]{display:none!important}
-footer{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:left;color:var(--muted);font-size:12px}
+footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:left;color:var(--muted);font-size:12px}
 @media (max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
  .desktop-only{display:none!important}
  .shell{padding-inline:16px}

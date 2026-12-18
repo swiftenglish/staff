@@ -26,3 +26,7 @@ Montserrat is self-hosted as two Latin WOFF2 files (400 and 600), with system-fo
 ## Resilience
 
 The teaching application links remain native anchors. The date request never blocks navigation, sends no credentials, and cannot overwrite the fallback after a timeout. Search remains a native Google GET form with UTF-8 text and automatic input direction; JavaScript trims leading/trailing whitespace only. The installation instructions distinguish embedded iOS browsers from Safari and do not assume every browser supports installation. Cross-application return navigation is intentionally unchanged pending device testing.
+
+## Final interface polish
+
+Application icons use the existing navy outline artwork without decorative tiles. Primary links and search controls have distinct active and keyboard-focus states. Search control boundaries use a shared high-contrast border token. The Reports link keeps a stable accessible name and associates its dynamic date status as a description. No application destinations, device visibility rules, report-date logic or installation logic have changed in this pass.

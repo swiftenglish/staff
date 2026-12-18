@@ -10,41 +10,38 @@ body{margin:0}
 ::selection{background:var(--selection);color:var(--ink)}
 .shell{max-width:1060px;margin:0 auto;padding-inline:28px}
 .top{background:var(--navy);border-top:3px solid var(--red);color:white}
-.top-inner{min-height:192px;display:flex;align-items:center;justify-content:space-between;gap:32px;padding-block:20px}
+.top-inner{min-height:128px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:16px}
 .identity{display:flex;align-items:center;gap:24px;min-width:0;flex:1}
 .logo-plaque{background:white;padding:8px;border-radius:4px;flex-shrink:0}
-.masthead-end{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
-.masthead-art{display:block;width:clamp(220px,30vw,340px);height:auto;flex-shrink:0;pointer-events:none}
+.masthead-end{display:flex;align-items:center;gap:20px;flex-shrink:0}
+.masthead-art{display:block;width:clamp(160px,19vw,240px);height:auto;flex-shrink:0;pointer-events:none}
 .theme-control{display:flex;align-items:center;gap:8px;color:#e4edf9;font-size:12px;font-weight:600}
-.theme-control select{font:inherit;font-size:14px;min-height:44px;max-width:100%;border:1px solid #a9bdd8;border-radius:22px;padding:8px 12px;background:#233f6d;color:#fff;color-scheme:dark;cursor:pointer}
+.theme-control select{font:inherit;font-size:16px;min-height:44px;max-width:100%;border:1px solid #a9bdd8;border-radius:22px;padding:8px 12px;background:#233f6d;color:#fff;color-scheme:dark;cursor:pointer}
 .theme-control select:focus-visible{outline:3px solid #d7e7fc;outline-offset:3px}
 .logo{display:block;width:88px;height:auto;flex-shrink:0}
 .identity-text{display:flex;flex-direction:column;line-height:1.4;min-width:0;overflow-wrap:anywhere}
-.identity-text h1{font-size:clamp(30px,3.8vw,48px);font-weight:600;letter-spacing:-.035em;color:white;margin:0;line-height:1.12}
-.tools-section{padding-top:32px}
-.tools{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:'timetable classroom' 'reports classroom';gap:var(--space-3)}
-.timetable-tool{grid-area:timetable}
+.identity-text h1{font-size:clamp(26px,3vw,38px);font-weight:600;letter-spacing:-.035em;color:white;margin:0;line-height:1.12}
+.tools-section{padding-top:var(--space-6)}
+.section-title{margin:0 0 var(--space-3);font-size:16px;line-height:1.4;font-weight:600;color:var(--ink)}
+.tools{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:'timetable classroom' 'reports classroom';background:var(--surface);border:1px solid var(--card-border);border-radius:16px;overflow:hidden}
+.timetable-tool{grid-area:timetable;border-block-end:1px solid var(--line)}
 .reports-tool{grid-area:reports}
-.classroom-tool{grid-area:classroom}
-.tool{display:flex;align-items:center;text-align:left;gap:var(--space-3);padding:var(--space-4);border-radius:16px;border:1px solid var(--card-border);background:var(--surface);text-decoration:none;color:var(--primary);min-height:100px;min-width:0;transition:border-color .18s,background-color .18s,color .18s}
-.tool:hover{border-color:var(--control-border);background:var(--hover)}
-.tool:active{border-color:var(--primary);background:var(--pressed)}
-.tile-icon{color:var(--icon-ink);background:var(--icon-bg);border-radius:50%;height:44px;width:44px;flex-shrink:0;display:grid;place-items:center}
+.classroom-tool{grid-area:classroom;border-inline-start:1px solid var(--line)}
+.tool{display:flex;align-items:center;text-align:left;gap:var(--space-4);padding:20px 24px;background:var(--surface);text-decoration:none;color:var(--primary);min-height:88px;min-width:0;transition:background-color .18s,color .18s}
+.tool:hover{background:var(--hover)}
+.tool:hover h3{text-decoration:underline;text-underline-offset:4px}
+.tool:active{background:var(--pressed)}
+.tile-icon{color:var(--primary);height:36px;width:36px;flex-shrink:0;display:grid;place-items:center}
 .tile-icon svg,#install-title svg,#installApp svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
-.tool h2{margin:0;color:var(--primary);font-size:16px;font-weight:600;line-height:1.35;letter-spacing:-.15px;overflow-wrap:anywhere}
+.tool h3{margin:0;color:var(--primary);font-size:17px;font-weight:600;line-height:1.35;letter-spacing:-.15px;overflow-wrap:anywhere}
 .tool-label{min-width:0;flex:1}
-.classroom-tool{position:relative;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px;padding:24px;background:var(--soft)}
-.classroom-tool .tile-icon{width:72px;height:72px;background:var(--surface);border-radius:24px}
-.classroom-tool .tile-icon svg{width:42px;height:42px}
+.classroom-tool{flex-direction:column;align-items:flex-start;justify-content:center;gap:var(--space-3);background:var(--soft)}
+.classroom-tool .tile-icon{width:44px;height:44px}
+.classroom-tool .tile-icon svg{width:38px;height:38px}
 .classroom-tool .tool-label{flex:0}
-.classroom-tool h2{font-size:22px;line-height:1.25}
-.classroom-tool .tool-arrow{position:absolute;inset-block-start:24px;inset-inline-end:24px}
-.tool-arrow{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:var(--muted);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.tool:hover .tool-arrow,.tool:active .tool-arrow{stroke:var(--primary)}
-@media (hover:hover) and (pointer:fine){.tool-arrow{transition:transform .18s ease-out,stroke .18s}.tool:hover .tool-arrow{transform:translateX(3px)}}
 .report-date{margin:4px 0 0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted);font-weight:400;line-height:1.4}
 .info-section{display:block}
-.info-card{background:transparent;border-top:1px solid var(--line);padding:16px 0 0;margin-top:24px}
+.info-card{background:transparent;padding:0;margin-top:24px;max-width:65ch}
 .info-card h2{margin:0 0 5px;color:var(--primary);font-size:14px;font-weight:600}
 .info-card p{font-size:13px;color:var(--muted);margin:5px 0 0}
 #install-title{display:flex;align-items:center;gap:9px}
@@ -57,6 +54,7 @@ button:hover:not(:disabled){background:var(--primary-hover)}
 #installApp svg{width:18px;height:18px;flex-shrink:0}
 #installApp:active:not(:disabled){background:var(--primary-active)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.tool:focus-visible{outline-offset:-4px}
 [hidden]{display:none!important}
 footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:left;color:var(--muted);font-size:12px}
 @media (max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
@@ -70,11 +68,11 @@ footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:
  .logo{width:72px;height:auto}
  .identity{gap:12px}
  .tools-section{padding-top:var(--space-4)}
- .tools{grid-template-columns:minmax(0,1fr);grid-template-areas:'timetable' 'reports';gap:var(--space-2)}
- .tool{min-height:80px;gap:var(--space-3)}
- .tile-icon{width:44px;height:44px;flex:0 0 44px}
- .tool h2{font-size:16px}
- .info-card{padding:14px 0 0;margin-top:20px}
+ .tools{grid-template-columns:minmax(0,1fr);grid-template-areas:'timetable' 'reports'}
+ .tool{min-height:80px;gap:var(--space-3);padding:16px}
+ .tile-icon{width:36px;height:36px;flex:0 0 36px}
+ .tool h3{font-size:16px}
+ .info-card{margin-top:20px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
@@ -115,6 +113,8 @@ footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:
 @keyframes dialogue-arrive{from{transform:translateX(10px);opacity:.7}to{transform:translateX(0);opacity:1}}
 @media (prefers-reduced-motion:no-preference){
  .signature-dialogue{animation:dialogue-arrive .6s cubic-bezier(.16,1,.3,1) both}
- html,.tool,.tile-icon,.google-search,.search-submit,#installApp,.tool h2,.report-date,.search-privacy,.info-card h2,.info-card p,footer{transition-property:background-color,color,border-color;transition-duration:.18s;transition-timing-function:ease-out}
+ html,.tool,.tile-icon,.google-search,.search-submit,#installApp,.tool h3,.report-date,.search-privacy,.info-card h2,.info-card p,footer{transition-property:background-color,color,border-color;transition-duration:.18s;transition-timing-function:ease-out}
 }
 @media (prefers-reduced-motion:reduce){.signature-dialogue{animation:none}}
+
+@media (min-width:768px) and (max-width:940px){.masthead-art{display:none}}

@@ -42,3 +42,7 @@ The portal uses a Material-inspired visual language: rounded surfaces, circular 
 ## Swift Signature
 
 On desktop, Timetable and Progress reports occupy two stacked launchers beside the larger Classroom Whiteboard launcher. On compact and touch-first layouts the classroom launcher and decorative artwork are hidden, retaining the two existing mobile destinations. The geometric dialogue artwork has a single, finite entrance animation. Theme changes use short colour transitions, with all new motion disabled by the reduced-motion preference. The theme selector and all navigation remain native controls. No animation libraries or new services are used.
+
+## Taste 2.6 refinement
+
+Applied the published `design-taste-frontend` guidelines (Taste Skill v2.6.0) to this existing task-focused portal: reduce ornamental navigation, keep the heading and actions close, and group the launchers as one workspace surface. The compact masthead retains the animated dialogue SVG and existing theme preferences. Desktop retains the asymmetric layout; mobile keeps its original two destinations. No upstream scripts or dependencies are installed. Source: https://github.com/Leonxlnx/taste-skill/blob/v2.6.0/skills/taste-skill/SKILL.md

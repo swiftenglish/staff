@@ -11,7 +11,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="swift-blue-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="swift-blue-180.png">
-  <link rel="stylesheet" href="styles.css?v=13">
+  <script src="theme.js?v=1"></script>
+  <link rel="stylesheet" href="styles.css?v=14">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=2" defer></script>
 </head>
@@ -19,7 +20,17 @@
   <header class="top">
     <div class="shell top-inner">
       <div class="identity"><div class="logo-plaque"><img class="logo" src="logo.png" width="333" height="235" alt="Swift English School"></div><div class="identity-text"><h1>Staff Portal</h1></div></div>
-      <img class="masthead-art" src="conversation.svg" width="300" height="128" alt="" aria-hidden="true">
+      <div class="masthead-end">
+        <img class="masthead-art" src="conversation.svg" width="300" height="128" alt="" aria-hidden="true">
+        <div class="theme-control" id="themeControl" hidden>
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+      </div>
     </div>
   </header>
   <main class="shell">

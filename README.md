@@ -34,3 +34,7 @@ Application icons use the existing navy outline artwork without decorative tiles
 ## Branded masthead
 
 The navy masthead contains the unchanged official school logo on a white plaque and a self-contained, decorative `conversation.svg` graphic using the existing Swift palette. The graphic is hidden on compact/touch-first layouts. Application links use left-aligned text, existing outline icons and a consistent chevron affordance. No additional libraries, third-party asset requests or application behaviour changes are required.
+
+## Appearance
+
+The portal uses a Material-inspired visual language: rounded surfaces, circular semantic icon containers, pill-shaped search and filled primary actions. The official masthead and Montserrat remain unchanged. Theme options are System (default), Light and Dark. System follows the operating system; explicit preferences are stored only in this browser under the namespaced key `swift-staff-theme`. No staff or student information is stored. The portal also follows the system colour scheme if JavaScript is unavailable. These settings apply to the portal only, not the linked applications. No Material framework or third-party assets are required.

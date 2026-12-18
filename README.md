@@ -17,7 +17,7 @@ Teacher-facing destinations were selected from the existing public `timetable`, 
 
 Change application links in `index.html`. Update the default report date only in `reports-v3/index.html` (the `input#date[type=date]` value). The portal reads that public same-origin HTML with credentials omitted, using an inert template, with a five-second request deadline. It shows a checking state and a plain-language fallback directing staff to Reports if the source cannot be read or is invalid. The fallback also works without JavaScript. The report date is not a submission deadline. The header uses the official Swift English School logo from the existing reports app, matching the supplied school logo. The favicon and 180, 192 and 512 px app icons use the supplied navy square logo; the header retains the white-background school logo. The reports app's public date input is the source of truth; no changes to authentication or other existing app functionality are needed.
 
-Teaching applications lead the homepage in both visual and keyboard order. Google web search sits below them, spans two grid columns on desktop and the full available width on mobile, and displays its confidentiality guidance next to the input. Installation remains secondary. Search terms are trimmed before submission, and whitespace-only terms are rejected. Search terms are sent to Google only on submission; the portal does not collect or store them. Results open in a separate browsing context, subject to browser behaviour. Staff should not search for confidential student information.
+Teaching applications lead the homepage in both visual and keyboard order. Google web search sits below them and spans the available content width on desktop and mobile, and displays its confidentiality guidance next to the input. Installation remains secondary. Search terms are trimmed before submission, and whitespace-only terms are rejected. Search terms are sent to Google only on submission; the portal does not collect or store them. Results open in a separate browsing context, subject to browser behaviour. Staff should not search for confidential student information.
 
 ## Design assets
 
@@ -33,8 +33,12 @@ Application icons use the existing navy outline artwork without decorative tiles
 
 ## Branded masthead
 
-The navy masthead contains the unchanged official school logo on a white plaque and a self-contained, decorative `conversation.svg` graphic using the existing Swift palette. The graphic is hidden on compact/touch-first layouts. Application links use left-aligned text, existing outline icons and a consistent chevron affordance. No additional libraries, third-party asset requests or application behaviour changes are required.
+The navy masthead contains the unchanged official school logo on a white plaque and a self-contained, decorative inline SVG using the existing Swift palette. The graphic is hidden on compact/touch-first layouts. Application links use left-aligned text, existing outline icons and a consistent chevron affordance. No additional libraries, third-party asset requests or application behaviour changes are required.
 
 ## Appearance
 
 The portal uses a Material-inspired visual language: rounded surfaces, circular semantic icon containers, pill-shaped search and filled primary actions. The official masthead and Montserrat remain unchanged. Theme options are System (default), Light and Dark. System follows the operating system; explicit preferences are stored only in this browser under the namespaced key `swift-staff-theme`. No staff or student information is stored. The portal also follows the system colour scheme if JavaScript is unavailable. These settings apply to the portal only, not the linked applications. No Material framework or third-party assets are required.
+
+## Swift Signature
+
+On desktop, Timetable and Progress reports occupy two stacked launchers beside the larger Classroom Whiteboard launcher. On compact and touch-first layouts the classroom launcher and decorative artwork are hidden, retaining the two existing mobile destinations. The geometric dialogue artwork has a single, finite entrance animation. Theme changes use short colour transitions, with all new motion disabled by the reduced-motion preference. The theme selector and all navigation remain native controls. No animation libraries or new services are used.

@@ -31,7 +31,7 @@ The teaching application links remain native anchors. The date request never blo
 
 Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and asymmetric teaching-app grid, with distinct blue, violet and green launcher surfaces. Compact and touch-first screens retain Timetable and Progress reports only. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
 
-The inline dialogue illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
+The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
 
 ## Performance
 

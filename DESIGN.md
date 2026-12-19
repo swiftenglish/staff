@@ -8,13 +8,13 @@ Mode: Operate. Version B selected by the user. Task-first launchers, not a marke
 - Desktop: full-width toolbar, bounded content, shaped tonal heading and an asymmetric teaching-app grid. Timetable leads; Progress reports and Classroom Whiteboard are stacked beside it. All links remain native.
 - App tones: blue (Timetable), violet (Reports), green (Classroom). Colour distinguishes tools, never conveys status alone; labels and icons remain present.
 - Compact: two full-width launcher rows, 48px controls and at least 88px launcher targets, safe-area padding. Classroom remains desktop-only.
-- Signature: a single theme-aware conversation illustration with a brief transform/opacity entrance; no entrance or transitions when reduced motion is requested.
+- Signature: a single theme-aware open-book illustration (selected option B) with a brief transform/opacity entrance; no entrance or transitions when reduced motion is requested.
 - No new navigation, fabricated content, accounts, photography, external dependencies or changes to existing report/search/install logic.
 
 ## Version B mobile polish
 - Light header retains the original white-background logo. Dark header reuses the already published 512px square navy logo, visually matching the supplied navy wordmark. Only surplus outer background is cropped in the header; the app icon files remain untouched. Both variants occupy the same aspect-ratio box and only the active variant is displayed.
 - Browser theme-color metadata follows the resolved appearance (white in light mode, #1e285b in dark mode), with CSS/system metadata fallbacks. Browser and OS support governs actual chrome rendering; the static manifest keeps its branded launch colour.
-- Compact header padding is 8px plus safe-area inset, logo width 76px, native selector still at least 48px. Compact heading minimum height is 84px (previously 100px); dialogue artwork is 108px wide. Dark Reports panel and icon use quieter violet tones (#373346 and #4b455e), with #eee6f6 text. Existing Google search and application layout remain unchanged.
+- Compact header padding is 8px plus safe-area inset, logo width 76px, native selector still at least 48px. Compact heading minimum height is 84px (previously 100px); open-book artwork is 108px wide. Dark Reports panel and icon use quieter violet tones (#373346 and #4b455e), with #eee6f6 text. Existing Google search and application layout remain unchanged.
 
 ## Seamless dark branding
 - The dark toolbar, logo background and native theme selector share #1e285b, taken directly from the existing 512px PNG logo palette. Dark-mode chrome metadata uses the same value. The dark logo container has no rounding and uses a less tight crop (1.18 scale instead of 1.34); the light logo and white toolbar are unchanged. Other Material surfaces and the installed app icon are unchanged.

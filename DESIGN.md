@@ -22,3 +22,7 @@ Mode: Operate. Version B selected by the user. Task-first launchers, not a marke
 ## Compact appearance and report alignment
 - The native appearance selector uses a 20px sun, moon or monitor icon alongside its selected text, with an accessible visually hidden Theme label. The preference icon represents the selected mode, not the resolved OS colour. The control is 136px wide and at least 48px high; all keyboard, native picker and persistence behaviour is retained.
 - The Progress reports title and date are vertically centred as one natural-height text block. The two/three-line date-space reservation is moved to the outer launcher minimum height (100px through 420px, 120px through 300px). Longer text is allowed to expand the row naturally. No palette or branding changes.
+
+## Desktop density refinement
+- On non-compact layouts, the masthead minimum height is 152px, with 16px block padding and a 264px open-book illustration. The desktop Timetable icon and title form a compact vertically centred group; the chevron is vertically centred independently.
+- Desktop installation uses an unboxed utility row with an outlined native installation button and existing instructions. The installed/standalone hiding and browser-specific fallback instructions are unchanged. The compact/touch-first layout is unchanged.

@@ -44,3 +44,5 @@ Browser theme-colour metadata tracks the resolved appearance where the browser s
 The dark header and theme selector use #1e285b, the existing navy logo asset's background colour, also reflected in theme-colour metadata. Dark logo cropping is relaxed and its container is square-cornered so the wordmark blends into the header. Light mode and the rest of the interface retain their existing colours.
 
 The appearance control uses a mode-specific SVG icon and compact native select, with an accessible Theme label. The Progress reports row reserves its minimum height rather than adding blank space beneath the date, allowing the title and date to centre together. All previous links, colour preferences, status-bar metadata, and report/search/install behaviours remain intact.
+
+Desktop density refinement: smaller masthead and book, vertically centred Timetable content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.

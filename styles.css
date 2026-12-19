@@ -112,3 +112,21 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
 @media(max-width:340px){.workspace-art{display:none}.workspace-heading{min-height:72px}}
 @media(max-width:300px){.google-search{flex-wrap:wrap}.google-search .search-submit{flex:1 0 100%}.reports-tool{min-height:120px}.theme-control{margin-inline-start:auto}}
 @media(forced-colors:active){a:focus-visible,button:focus-visible,select:focus-visible,.google-search input:focus-visible{outline-color:Highlight}.tool,.tile-icon{border:1px solid ButtonText}}
+
+/* Desktop-only density refinement; exclude the existing compact/touch-first layout. */
+@media(min-width:768px) and (hover:hover),(min-width:768px) and (pointer:fine),(min-width:768px) and (pointer:none),(min-width:1025px){
+ .workspace-heading{min-height:152px;padding-block:16px;margin-bottom:24px}
+ .workspace-art{width:264px}
+ .timetable-tool{justify-content:center;gap:14px}
+ .timetable-tool .tool-arrow{inset-block-end:auto;top:50%;translate:0 -50%}
+ .info-card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;row-gap:4px;align-items:center;max-width:none;margin-top:24px;padding:0;background:transparent;border-radius:0}
+ .info-card h2{grid-column:1;grid-row:1;margin:0}
+ .info-card p{grid-column:1;grid-row:2;margin:0}
+ #installApp{grid-column:2;grid-row:1 / span 2;margin:0;background:transparent;color:var(--primary);border:1px solid var(--control-border);min-height:48px}
+ #installApp:active:not(:disabled){background:var(--selection)}
+ .info-card .install-help{grid-column:1 / -1;grid-row:3;margin-top:4px}
+ footer.shell{padding-block-start:20px}
+}
+@media(min-width:768px) and (hover:hover) and (pointer:fine){
+ #installApp:hover:not(:disabled){background:var(--surface)}
+}

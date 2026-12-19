@@ -18,3 +18,7 @@ Mode: Operate. Version B selected by the user. Task-first launchers, not a marke
 
 ## Seamless dark branding
 - The dark toolbar, logo background and native theme selector share #1e285b, taken directly from the existing 512px PNG logo palette. Dark-mode chrome metadata uses the same value. The dark logo container has no rounding and uses a less tight crop (1.18 scale instead of 1.34); the light logo and white toolbar are unchanged. Other Material surfaces and the installed app icon are unchanged.
+
+## Compact appearance and report alignment
+- The native appearance selector uses a 20px sun, moon or monitor icon alongside its selected text, with an accessible visually hidden Theme label. The preference icon represents the selected mode, not the resolved OS colour. The control is 136px wide and at least 48px high; all keyboard, native picker and persistence behaviour is retained.
+- The Progress reports title and date are vertically centred as one natural-height text block. The two/three-line date-space reservation is moved to the outer launcher minimum height (100px through 420px, 120px through 300px). Longer text is allowed to expand the row naturally. No palette or branding changes.

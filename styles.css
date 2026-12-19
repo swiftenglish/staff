@@ -21,8 +21,13 @@ body{margin:0;min-height:100vh}
  :root:not([data-theme]) .logo-light{display:none}
  :root:not([data-theme]) .logo-dark{display:block}
 }
-.theme-control{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:14px;font-weight:600;min-width:0;max-width:100%}
-.theme-control select{font:inherit;font-size:16px;font-weight:400;min-height:48px;max-width:100%;padding:8px 16px;background:var(--header-bg);color:var(--ink);border:1px solid var(--control-border);border-radius:24px;cursor:pointer}
+.theme-control{position:relative;display:flex;align-items:center;color:var(--ink);font-size:14px;font-weight:600;min-width:0;max-width:100%}
+.theme-symbol{position:absolute;inset-inline-start:12px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.theme-symbol g{display:none}
+.theme-symbol .theme-icon-system{display:inline}
+:root[data-theme-preference="light"] .theme-symbol .theme-icon-system,:root[data-theme-preference="dark"] .theme-symbol .theme-icon-system{display:none}
+:root[data-theme-preference="light"] .theme-symbol .theme-icon-light,:root[data-theme-preference="dark"] .theme-symbol .theme-icon-dark{display:inline}
+.theme-control select{font:inherit;font-size:16px;font-weight:400;min-height:48px;width:136px;max-width:100%;padding:8px 10px 8px 38px;background:var(--header-bg);color:var(--ink);border:1px solid var(--control-border);border-radius:24px;cursor:pointer}
 :root[data-theme] .theme-control[hidden]{display:flex!important;visibility:hidden}
 main.shell{padding-block:24px 0}
 .workspace-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:176px;margin-bottom:32px;padding:24px 32px;background:var(--hero);color:var(--hero-ink);border-radius:32px 32px 12px 32px}
@@ -82,7 +87,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
  .desktop-only{display:none!important}
  .shell,.top-inner,.info-section{max-width:712px;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
  .logo-plaque{width:76px;border-radius:var(--logo-radius,8px)}
- .theme-control select{min-width:96px;padding:6px 12px}
+ .theme-control select{padding-block:6px}
  main.shell{padding-block:16px 0}
  .workspace-heading{min-height:84px;margin-bottom:24px;padding:16px;border-radius:24px 24px 8px 24px}
  h1{font-size:24px}
@@ -102,7 +107,8 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
  .info-card{padding:16px;margin-top:24px}
  #installApp{font-size:16px}
 }
-@media(max-width:420px){.report-date{min-block-size:2.8em}}
+/* Reserve space on the launcher, not below the date: centre the actual text block. */
+@media(max-width:420px){.reports-tool{min-height:100px}}
 @media(max-width:340px){.workspace-art{display:none}.workspace-heading{min-height:72px}}
-@media(max-width:300px){.google-search{flex-wrap:wrap}.google-search .search-submit{flex:1 0 100%}.report-date{min-block-size:4.2em}.theme-control{margin-inline-start:auto}}
+@media(max-width:300px){.google-search{flex-wrap:wrap}.google-search .search-submit{flex:1 0 100%}.reports-tool{min-height:120px}.theme-control{margin-inline-start:auto}}
 @media(forced-colors:active){a:focus-visible,button:focus-visible,select:focus-visible,.google-search input:focus-visible{outline-color:Highlight}.tool,.tile-icon{border:1px solid ButtonText}}

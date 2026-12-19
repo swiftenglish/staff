@@ -27,34 +27,14 @@ Montserrat is self-hosted as two Latin WOFF2 files (400 and 600), with system-fo
 
 The teaching application links remain native anchors. The date request never blocks navigation, sends no credentials, and cannot overwrite the fallback after a timeout. Search remains a native Google GET form with UTF-8 text and automatic input direction; JavaScript trims leading/trailing whitespace only. The installation instructions distinguish embedded iOS browsers from Safari and do not assume every browser supports installation. Cross-application return navigation is intentionally unchanged pending device testing.
 
-## Final interface polish
+## Appearance and layout
 
-Application icons use the existing navy outline artwork without decorative tiles. Primary links and search controls have distinct active and keyboard-focus states. Search control boundaries use a shared high-contrast border token. The Reports link keeps a stable accessible name and associates its dynamic date status as a description. No application destinations, device visibility rules, report-date logic or installation logic have changed in this pass.
+Apple Workspace uses the existing school logo, self-hosted Montserrat and a restrained cool-toned workspace. Desktop uses a utility rail for appearance and installation, with all three teaching applications in a grouped navigation surface and Google search directly below. Compact and touch-first screens use a single-column layout with Timetable and Progress reports; Classroom Whiteboard is desktop-only. Light, Dark and System appearance options use the same local `swift-staff-theme` preference. The OS scheme is respected without JavaScript. Theme choices apply only to this portal.
 
-## Branded masthead
-
-The navy masthead contains the unchanged official school logo on a white plaque and a self-contained, decorative inline SVG using the existing Swift palette. The graphic is hidden on compact/touch-first layouts. Application links use left-aligned text, existing outline icons and a consistent chevron affordance. No additional libraries, third-party asset requests or application behaviour changes are required.
-
-## Appearance
-
-The portal uses a Material-inspired visual language: rounded surfaces, circular semantic icon containers, pill-shaped search and filled primary actions. The official masthead and Montserrat remain unchanged. Theme options are System (default), Light and Dark. System follows the operating system; explicit preferences are stored only in this browser under the namespaced key `swift-staff-theme`. No staff or student information is stored. The portal also follows the system colour scheme if JavaScript is unavailable. These settings apply to the portal only, not the linked applications. No Material framework or third-party assets are required.
-
-## Swift Signature
-
-On desktop, Timetable and Progress reports occupy two stacked launchers beside the larger Classroom Whiteboard launcher. On compact and touch-first layouts the classroom launcher and decorative artwork are hidden, retaining the two existing mobile destinations. The geometric dialogue artwork has a single, finite entrance animation. Theme changes use short colour transitions, with all new motion disabled by the reduced-motion preference. The theme selector and all navigation remain native controls. No animation libraries or new services are used.
-
-## Taste 2.6 refinement
-
-Applied the published `design-taste-frontend` guidelines (Taste Skill v2.6.0) to this existing task-focused portal: reduce ornamental navigation, keep the heading and actions close, and group the launchers as one workspace surface. The compact masthead retains the animated dialogue SVG and existing theme preferences. Desktop retains the asymmetric layout; mobile keeps its original two destinations. No upstream scripts or dependencies are installed. Source: https://github.com/Leonxlnx/taste-skill/blob/v2.6.0/skills/taste-skill/SKILL.md
+The decorative dialogue SVG is authored inline, theme-aware and hidden on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus and 48px form controls are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
 
 ## Performance
 
-The theme bootstrap is inlined in the HTML head so the saved appearance can be resolved without a separate parser-blocking request. Keep the existing theme.js file for older cached HTML; the inline script is the current implementation. The 600-weight self-hosted Montserrat font is preloaded. Space for the theme control is reserved when the bootstrap runs, and the report status has a two-line minimum height at widths up to 360 CSS pixels. The report-date fetch waits for the page load event or at most 800 ms, whichever is first, and requests low network priority where supported. The existing five-second request deadline, origin restriction, credential omission and HTML source of truth are retained. The whole Reports HTML is still fetched once; no duplicate date or additional backend is introduced. No service worker, analytics or new dependencies are added.
+The theme bootstrap is inline in the HTML head; the 600-weight font is preloaded. Keep `theme.js` for older cached HTML. The report-date fetch waits for the page load event or at most 800ms, then uses its five-second request deadline, omitted credentials and existing same-origin source of truth. No service worker, analytics or new dependencies are added.
 
-## Frontend-design review
-
-Applied the published frontend-design guidance from Anthropic's skills repository (revision c82f95bc9d46711013adb11f692bcd915f559ce0) as a targeted refinement, not a redesign. Design direction: Swift navy (#162d59), red (#b74b3d), light surface (#ffffff), light background (#f4f6f8), dark surface (#1d2735) and dark background (#101722). Montserrat remains the single type family. The animated dialogue motif is the sole decorative focal point; the asymmetric workspace and native theme control are retained. Underlined application names provide an explicit link affordance without routine arrows. Hover effects on application links are restricted to fine-pointer devices; keyboard focus and pressed states remain independent. Report and supporting text are slightly larger; narrow-screen report status space is reserved through 420px to accommodate wrapping. No new copy, script, font or dependency is introduced. Source: https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md
-
-## Mobile UI review
-
-Applied relevant mobile-app-ui-design principles from https://github.com/ceorkm/mobile-app-ui-design/blob/main/SKILL.md (inspected blob 2e3c52fd15a7e3756ba55560accebd59e751138c). Compact layouts use three font sizes (14, 16, 24px), two existing font weights, 4px/8px spacing increments and larger native touch targets (48px controls, 88px launcher rows). Safe-area padding accommodates notches and home indicators in standalone and browser views. The theme selector remains a native control; application links and search remain directly accessible. The desktop layout, two mobile destinations and three appearance modes are unchanged. No sticky bottom controls, search history, ornamental motion or framework added; these would not serve this launcher and could introduce privacy or interaction costs.
+See DESIGN.md for the current interface system. The previous visual revisions remain available in Git history.

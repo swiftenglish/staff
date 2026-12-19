@@ -1,0 +1,3 @@
+# Swift Staff Portal
+
+Public static launcher intended for Swift English School staff. It is not an authentication boundary. Staff can open Timetable, Progress reports and (desktop only) Classroom Whiteboard; the portal displays the default report date from Reports, offers Google web search with confidentiality guidance, browser-dependent installation and Light, Dark or System appearance. Preserve existing links, native navigation, privacy protections, official logo, Montserrat and responsive device policy. No staff/student data, secrets, administrative links or Teacher Library are included. No backend, account system or paid services are required.

@@ -60,16 +60,15 @@
   });
 })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="styles.css?v=20">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
 </head>
 <body>
   <header class="top">
-    <div class="shell top-inner">
-      <div class="identity"><div class="logo-plaque"><img class="logo" src="logo.png" width="333" height="235" alt="Swift English School"></div><div class="identity-text"><h1>Staff Portal</h1></div></div>
-      <div class="masthead-end">
-        <div class="theme-control" id="themeControl" hidden>
+    <div class="top-inner">
+      <div class="logo-plaque"><img class="logo" src="logo.png" width="333" height="235" alt="Swift English School"></div>
+      <div class="theme-control" id="themeControl" hidden>
           <label for="themeSelect">Theme</label>
           <select id="themeSelect">
             <option value="system">System</option>
@@ -77,35 +76,38 @@
             <option value="dark">Dark</option>
           </select>
         </div>
-        <svg class="masthead-art signature-art" width="360" height="144" viewBox="0 0 360 144" fill="none" aria-hidden="true" focusable="false">
-          <path d="M22 18H196V88H98L65 118V88H22Z" fill="#233f6d" stroke="#90aac0" stroke-width="1.5"/>
-          <path d="M42 37H156M42 51H130M42 65H104" stroke="#b8c9da" stroke-width="3" stroke-linecap="round"/>
-          <g class="signature-dialogue">
-            <path d="M144 40H328V115H284L260 137V115H144Z" fill="#dce7f3"/>
-            <path d="M165 61H298M165 76H266M165 91H230" stroke="#162d59" stroke-width="3" stroke-linecap="round"/>
-            <path d="M300 40H328V68H300Z" fill="#b74b3d"/>
-          </g>
-          <path d="M221 18H268" stroke="#90aac0" stroke-width="1.5"/>
-          <circle cx="279" cy="18" r="3" fill="#dce7f3"/>
-        </svg>
-      </div>
     </div>
   </header>
-  <main class="shell">
+  <main class="shell" id="workspace">
+    <div class="workspace-heading">
+      <h1>Staff Portal</h1>
+      <svg class="workspace-art" width="216" height="96" viewBox="0 0 216 96" fill="none" aria-hidden="true" focusable="false">
+        <path d="M17 11H133V59H76L56 77V59H17Q10 59 10 52V18Q10 11 17 11Z" fill="var(--art-back)" stroke="var(--art-line)" stroke-width="1.5"/>
+        <path d="M29 27H103M29 38H87M29 49H69" stroke="var(--art-line)" stroke-width="2" stroke-linecap="round"/>
+        <g class="signature-dialogue">
+          <path d="M90 30H199Q206 30 206 37V72Q206 79 199 79H179L166 91V79H90Q83 79 83 72V37Q83 30 90 30Z" fill="var(--art-front)" stroke="var(--art-line)" stroke-width="1.5"/>
+          <path d="M99 46H183M99 57H165M99 68H142" stroke="var(--primary)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="190" cy="13" r="4" fill="var(--red)"/>
+        </g>
+      </svg>
+    </div>
     <section aria-labelledby="appsTitle" class="tools-section">
       <h2 class="section-title" id="appsTitle">Teaching applications</h2>
       <div class="tools">
         <a class="tool timetable-tool" href="https://swiftenglish.github.io/timetable/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></svg></span>
           <div class="tool-label"><h3>Timetable</h3></div>
+          <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool reports-tool" id="reportsLink" aria-labelledby="reportsTitle" aria-describedby="reportDate" href="https://swiftenglish.github.io/reports-v3/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h6"/></svg></span>
           <div class="tool-label"><h3 id="reportsTitle">Progress reports</h3><p class="report-date" id="reportDate" role="status">Check the default date in Reports.</p></div>
+          <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool desktop-only classroom-tool" href="https://swiftenglish.github.io/classroom/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4M7 8h10M7 12h6"/></svg></span>
           <div class="tool-label"><h3>Classroom Whiteboard</h3></div>
+          <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
       </div>
     </section>
@@ -118,14 +120,14 @@
       </form>
       <p class="search-privacy" id="searchPrivacy">Do not enter confidential student information in Google searches.</p>
     </section>
-    <section class="info-section" aria-label="Installation">
+  </main>
+  <section class="info-section" aria-label="Installation">
       <div class="info-card" id="installPanel" hidden aria-labelledby="install-title">
         <h2 id="install-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Install Swift Staff</h2><p>Add the portal to your home screen or desktop.</p>
         <button id="installApp" type="button" hidden>Install app <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v15m-5-5 5 5 5-5"/></svg></button>
         <p class="install-help" id="installHelp" role="status" hidden></p>
       </div>
-    </section>
-  </main>
+  </section>
   <footer class="shell">For school staff only.</footer>
 </body>
 </html>

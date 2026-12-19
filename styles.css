@@ -126,3 +126,30 @@ footer.shell{margin-top:var(--space-6);padding-bottom:var(--space-6);text-align:
 
 /* A two-line date status prevents narrow-screen launcher and search reflow. */
 @media (max-width:420px){.report-date{min-block-size:2.8em}}
+
+/* Mobile UI: safe-area-aware spacing, three text sizes and generous native targets. */
+@media (max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
+ .shell{padding-left:max(16px, env(safe-area-inset-left));padding-right:max(16px, env(safe-area-inset-right))}
+ .top-inner{padding-top:calc(12px + env(safe-area-inset-top, 0px));padding-bottom:12px}
+ .identity-text h1{font-size:24px}
+ .logo-plaque{padding:4px}
+ .theme-control{font-size:14px}
+ .theme-control select{min-height:48px}
+ .section-title,.tool h3,.info-card h2,button{font-size:16px}
+ .report-date,.search-privacy,.info-card p,footer.shell{font-size:14px}
+ .tools-section{padding-top:24px}
+ .tool{min-height:88px}
+ .search-section{margin-top:24px}
+ .google-search{padding:4px 4px 4px 12px;min-height:58px}
+ .google-search input,.google-search .search-submit,#installApp{min-height:48px}
+ .info-card{margin-top:24px}
+ footer.shell{padding-bottom:calc(24px + env(safe-area-inset-bottom, 0px))}
+}
+@media (max-width:460px){
+ .masthead-end{margin-inline-start:auto}
+}
+@media (max-width:300px){
+ .google-search{flex-wrap:wrap}
+ .google-search input{flex:1 1 0;width:0}
+ .google-search .search-submit{flex:1 0 100%}
+}

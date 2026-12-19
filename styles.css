@@ -1,20 +1,20 @@
 /* Swift Staff Portal — Material 3 Expressive-inspired. Montserrat: SIL OFL 1.1. */
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-400-normal.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-600-normal.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
-:root{--navy:#162d59;--red:#b74b3d;color-scheme:light;--bg:#f4f6fb;--surface:#fff;--ink:#17243a;--muted:#526176;--line:#cbd5e3;--primary:#162d59;--on-primary:#fff;--primary-hover:#284575;--primary-active:#203a66;--control-border:#6c7f99;--focus:#245e94;--selection:#dce7f5;--hero:#dce8fa;--hero-ink:#162d59;--art-back:#a9c5ec;--art-front:#fff;--art-ink:#162d59;--art-front-ink:#284575;--art-accent:#b74b3d;--timetable:#dfeafa;--timetable-ink:#173865;--timetable-icon:#c2d7f5;--reports:#ece6f6;--reports-ink:#422e65;--reports-icon:#dcd0ee;--classroom:#dcefe9;--classroom-ink:#164c3f;--classroom-icon:#bde1d6}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}
-@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}}
+:root{--navy:#162d59;--red:#b74b3d;color-scheme:light;--header-bg:#fff;--bg:#f4f6fb;--surface:#fff;--ink:#17243a;--muted:#526176;--line:#cbd5e3;--primary:#162d59;--on-primary:#fff;--primary-hover:#284575;--primary-active:#203a66;--control-border:#6c7f99;--focus:#245e94;--selection:#dce7f5;--hero:#dce8fa;--hero-ink:#162d59;--art-back:#a9c5ec;--art-front:#fff;--art-ink:#162d59;--art-front-ink:#284575;--art-accent:#b74b3d;--timetable:#dfeafa;--timetable-ink:#173865;--timetable-icon:#c2d7f5;--reports:#ece6f6;--reports-ink:#422e65;--reports-icon:#dcd0ee;--classroom:#dcefe9;--classroom-ink:#164c3f;--classroom-icon:#bde1d6}
+:root[data-theme="dark"]{color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}}
 *{box-sizing:border-box}
 html{min-height:100%;font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55;background:var(--bg);color:var(--ink)}
 body{margin:0;min-height:100vh}
 ::selection{background:var(--selection);color:var(--ink)}
 [hidden]{display:none!important}
 .shell,.top-inner,.info-section{width:100%;max-width:1120px;margin-inline:auto;padding-inline:max(24px,env(safe-area-inset-left,0px)) max(24px,env(safe-area-inset-right,0px));min-width:0}
-.top{background:var(--surface);border-block-end:1px solid var(--line)}
+.top{background:var(--header-bg);border-block-end:1px solid var(--line)}
 .top-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:calc(8px + env(safe-area-inset-top,0px)) 8px}
-.logo-plaque{background:#fff;border-radius:10px;display:inline-flex;flex-shrink:0;width:84px;aspect-ratio:333/235;overflow:hidden}
+.logo-plaque{background:var(--header-bg);border-radius:var(--logo-radius,10px);display:inline-flex;flex-shrink:0;width:84px;aspect-ratio:333/235;overflow:hidden}
 .logo{display:block;width:100%;height:100%;object-fit:contain}
-.logo-dark{display:none;object-fit:cover;transform:scale(1.34)}
+.logo-dark{display:none;object-fit:cover;transform:scale(1.18)}
 :root[data-theme="dark"] .logo-light{display:none}
 :root[data-theme="dark"] .logo-dark{display:block}
 @media(prefers-color-scheme:dark){
@@ -22,7 +22,7 @@ body{margin:0;min-height:100vh}
  :root:not([data-theme]) .logo-dark{display:block}
 }
 .theme-control{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:14px;font-weight:600;min-width:0;max-width:100%}
-.theme-control select{font:inherit;font-size:16px;font-weight:400;min-height:48px;max-width:100%;padding:8px 16px;background:var(--surface);color:var(--ink);border:1px solid var(--control-border);border-radius:24px;cursor:pointer}
+.theme-control select{font:inherit;font-size:16px;font-weight:400;min-height:48px;max-width:100%;padding:8px 16px;background:var(--header-bg);color:var(--ink);border:1px solid var(--control-border);border-radius:24px;cursor:pointer}
 :root[data-theme] .theme-control[hidden]{display:flex!important;visibility:hidden}
 main.shell{padding-block:24px 0}
 .workspace-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:176px;margin-bottom:32px;padding:24px 32px;background:var(--hero);color:var(--hero-ink);border-radius:32px 32px 12px 32px}
@@ -81,7 +81,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
 @media(max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
  .desktop-only{display:none!important}
  .shell,.top-inner,.info-section{max-width:712px;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
- .logo-plaque{width:76px;border-radius:8px}
+ .logo-plaque{width:76px;border-radius:var(--logo-radius,8px)}
  .theme-control select{min-width:96px;padding:6px 12px}
  main.shell{padding-block:16px 0}
  .workspace-heading{min-height:84px;margin-bottom:24px;padding:16px;border-radius:24px 24px 8px 24px}

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1d2939" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1e285b" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
@@ -30,7 +30,7 @@
     const resolved = preference === 'system' ? (media && media.matches ? 'dark' : 'light') : preference;
     document.documentElement.setAttribute('data-theme', resolved);
     // Keep browser chrome aligned with the resolved appearance where supported.
-    const chromeColour = resolved === 'dark' ? '#1d2939' : '#ffffff';
+    const chromeColour = resolved === 'dark' ? '#1e285b' : '#ffffff';
     document.querySelectorAll('meta[name="theme-color"]').forEach(meta => meta.setAttribute('content', chromeColour));
     if (select) select.value = preference;
   }
@@ -64,7 +64,7 @@
   });
 })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=22">
+  <link rel="stylesheet" href="styles.css?v=23">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
 </head>

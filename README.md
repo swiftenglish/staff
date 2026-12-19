@@ -40,3 +40,5 @@ The theme bootstrap is inline in the HTML head; the 600-weight font is preloaded
 See DESIGN.md for the current interface system. The previous visual revisions remain available in Git history.
 
 Browser theme-colour metadata tracks the resolved appearance where the browser supports runtime changes; without JavaScript it follows system colour preference where supported. The manifest's static branded launch colour and app icons are unchanged. Version B's compact toolbar and masthead are shorter; the native theme selector remains at least 48px and the dark Reports surface uses a more muted violet. No application, search or installation logic changes.
+
+The dark header and theme selector use #1e285b, the existing navy logo asset's background colour, also reflected in theme-colour metadata. Dark logo cropping is relaxed and its container is square-cornered so the wordmark blends into the header. Light mode and the rest of the interface retain their existing colours.

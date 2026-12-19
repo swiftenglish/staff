@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#162D59">
+  <meta name="theme-color" content="#1d2939" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
   <meta name="apple-mobile-web-app-title" content="Swift Staff">
@@ -28,6 +29,9 @@
   function apply() {
     const resolved = preference === 'system' ? (media && media.matches ? 'dark' : 'light') : preference;
     document.documentElement.setAttribute('data-theme', resolved);
+    // Keep browser chrome aligned with the resolved appearance where supported.
+    const chromeColour = resolved === 'dark' ? '#1d2939' : '#ffffff';
+    document.querySelectorAll('meta[name="theme-color"]').forEach(meta => meta.setAttribute('content', chromeColour));
     if (select) select.value = preference;
   }
   apply();
@@ -60,14 +64,14 @@
   });
 })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
-      <div class="logo-plaque"><img class="logo" src="logo.png" width="333" height="235" alt="Swift English School"></div>
+      <div class="logo-plaque"><img class="logo logo-light" src="logo.png" width="333" height="235" alt="Swift English School"><img class="logo logo-dark" src="swift-blue-512.png" width="512" height="512" alt="Swift English School"></div>
       <div class="theme-control" id="themeControl" hidden>
           <label for="themeSelect">Theme</label>
           <select id="themeSelect">

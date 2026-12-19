@@ -29,9 +29,9 @@ The teaching application links remain native anchors. The date request never blo
 
 ## Appearance and layout
 
-Apple Workspace uses the existing school logo, self-hosted Montserrat and a restrained cool-toned workspace. Desktop uses a utility rail for appearance and installation, with all three teaching applications in a grouped navigation surface and Google search directly below. Compact and touch-first screens use a single-column layout with Timetable and Progress reports; Classroom Whiteboard is desktop-only. Light, Dark and System appearance options use the same local `swift-staff-theme` preference. The OS scheme is respected without JavaScript. Theme choices apply only to this portal.
+Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and asymmetric teaching-app grid, with distinct blue, violet and green launcher surfaces. Compact and touch-first screens retain Timetable and Progress reports only. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
 
-The decorative dialogue SVG is authored inline, theme-aware and hidden on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus and 48px form controls are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
+The inline dialogue illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
 
 ## Performance
 

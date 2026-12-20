@@ -5,13 +5,13 @@ Static, mobile-first application launcher for Swift English School. Deployment t
 ## Deployment
 
 1. In repository Settings → Pages, select **Deploy from a branch**, `main`, `/(root)`, then Save.
-2. Check the Pages build and open the site on a phone. Confirm two application links on mobile and three on desktop, installation and the report sign-in flow.
+2. Check the Pages build and open the site on a phone. Confirm three application links on mobile and four on desktop, installation and the report sign-in flow.
 
 No framework, build command, credentials, API key, service worker or backend is needed. The PWA manifest provides install metadata; installation depends on browser support and HTTPS. There is no deliberate offline caching or personal data collection. App links navigate normally, so separate apps may open in a browser rather than remain in the standalone portal window. No single sign-on is implemented.
 
 ## Link and access policy
 
-Teacher-facing destinations were selected from the existing public `timetable`, `reports-v3`, and `classroom` repositories. Mobile layouts show only timetable and reports; desktop layouts also show Classroom Whiteboard. The administration notice has been removed. Teacher Library is excluded on every device. The layout switches at 767 CSS pixels or on touch-first screens up to 1024 CSS pixels. Application cards show their names and icons. Progress reports displays the default report date from the public reports page when available. GitHub Pages builds for the linked apps were verified successful on 10 December 2026; independent direct HTTP access could not be verified in the session. `reports-v3` is the current report app, not the legacy `reports` repository. Private repository URLs and administrative links are deliberately excluded until role-based access and intended audience have been confirmed. A public static launcher is not an authentication boundary. Do not place staff/student information, secrets or restricted content in it.
+Teacher-facing destinations were selected from the existing public `timetable`, `reports-v3`, `resources`, and `classroom` repositories. Mobile layouts show Timetable, Progress reports and Swift Books; desktop layouts also show Classroom Whiteboard. Swift Books opens the current PIN-gated resource library, not the retired legacy interface. The administration notice has been removed. The layout switches at 767 CSS pixels or on touch-first screens up to 1024 CSS pixels. Application cards show their names and icons. Progress reports displays the default report date from the public reports page when available. GitHub Pages builds for the linked apps were verified successful on 10 December 2026; independent direct HTTP access could not be verified in the session. `reports-v3` is the current report app, not the legacy `reports` repository. Private repository URLs and administrative links are deliberately excluded until role-based access and intended audience have been confirmed. A public static launcher is not an authentication boundary. Do not place staff/student information, secrets or restricted content in it.
 
 ## Maintenance
 
@@ -29,9 +29,9 @@ The teaching application links remain native anchors. The date request never blo
 
 ## Appearance and layout
 
-Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and asymmetric teaching-app grid, with distinct blue, violet and green launcher surfaces. Compact and touch-first screens retain Timetable and Progress reports only. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
+Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and two-column teaching-app grid, with distinct blue, violet, warm amber and green launcher surfaces. Compact and touch-first screens show Timetable, Progress reports and Swift Books. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
 
-The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and all application destinations are unchanged. No notices, new accounts, exams, resource links, trackers or dependencies are added.
+The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and existing application destinations are unchanged. No new accounts, trackers or dependencies are added.
 
 ## Performance
 

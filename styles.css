@@ -1,9 +1,9 @@
 /* Swift Staff Portal — Material 3 Expressive-inspired. Montserrat: SIL OFL 1.1. */
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-400-normal.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Montserrat;src:url("fonts/montserrat-latin-600-normal.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}
-:root{--navy:#162d59;--red:#b74b3d;color-scheme:light;--header-bg:#fff;--bg:#f4f6fb;--surface:#fff;--ink:#17243a;--muted:#526176;--line:#cbd5e3;--primary:#162d59;--on-primary:#fff;--primary-hover:#284575;--primary-active:#203a66;--control-border:#6c7f99;--focus:#245e94;--selection:#dce7f5;--hero:#dce8fa;--hero-ink:#162d59;--art-back:#a9c5ec;--art-front:#fff;--art-ink:#162d59;--art-front-ink:#284575;--art-accent:#b74b3d;--timetable:#dfeafa;--timetable-ink:#173865;--timetable-icon:#c2d7f5;--reports:#ece6f6;--reports-ink:#422e65;--reports-icon:#dcd0ee;--classroom:#dcefe9;--classroom-ink:#164c3f;--classroom-icon:#bde1d6}
-:root[data-theme="dark"]{color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}
-@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51}}
+:root{--navy:#162d59;--red:#b74b3d;color-scheme:light;--header-bg:#fff;--bg:#f4f6fb;--surface:#fff;--ink:#17243a;--muted:#526176;--line:#cbd5e3;--primary:#162d59;--on-primary:#fff;--primary-hover:#284575;--primary-active:#203a66;--control-border:#6c7f99;--focus:#245e94;--selection:#dce7f5;--hero:#dce8fa;--hero-ink:#162d59;--art-back:#a9c5ec;--art-front:#fff;--art-ink:#162d59;--art-front-ink:#284575;--art-accent:#b74b3d;--timetable:#dfeafa;--timetable-ink:#173865;--timetable-icon:#c2d7f5;--reports:#ece6f6;--reports-ink:#422e65;--reports-icon:#dcd0ee;--classroom:#dcefe9;--classroom-ink:#164c3f;--classroom-icon:#bde1d6;--books:#f5e7cc;--books-ink:#61441f;--books-icon:#ead4a8}
+:root[data-theme="dark"]{color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51;--books:#463a2b;--books-ink:#f6e5c7;--books-icon:#5c4932}
+@media(prefers-color-scheme:dark){:root:not([data-theme]){color-scheme:dark;--header-bg:#1e285b;--logo-radius:0px;--bg:#111925;--surface:#1d2939;--ink:#edf2f9;--muted:#b9c8dc;--line:#475b73;--primary:#c4d9fc;--on-primary:#152b4b;--primary-hover:#d6e5fc;--primary-active:#abc7ed;--control-border:#91a5bf;--focus:#bedaff;--selection:#344962;--hero:#233c61;--hero-ink:#edf4ff;--art-back:#416a9d;--art-front:#c4d9fc;--art-ink:#fff;--art-front-ink:#162d59;--art-accent:#e8a39a;--timetable:#263f61;--timetable-ink:#dceaff;--timetable-icon:#36577e;--reports:#373346;--reports-ink:#eee6f6;--reports-icon:#4b455e;--classroom:#24463e;--classroom-ink:#d4f4e7;--classroom-icon:#345c51;--books:#463a2b;--books-ink:#f6e5c7;--books-icon:#5c4932}}
 *{box-sizing:border-box}
 html{min-height:100%;font-family:Montserrat,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.55;background:var(--bg);color:var(--ink)}
 body{margin:0;min-height:100vh}
@@ -34,22 +34,23 @@ main.shell{padding-block:24px 0}
 h1{font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.15;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere;min-width:0}
 .workspace-art{display:block;width:320px;max-width:42%;height:auto;flex-shrink:0;pointer-events:none}
 .section-title{font-size:18px;font-weight:600;line-height:1.4;margin:0 0 12px;color:var(--ink)}
-.tools{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"timetable reports" "timetable classroom";gap:12px}
+.tools{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"timetable reports" "books classroom";gap:12px}
 .timetable-tool{grid-area:timetable;--tile:var(--timetable);--tile-ink:var(--timetable-ink);--tile-icon:var(--timetable-icon)}
 .reports-tool{grid-area:reports;--tile:var(--reports);--tile-ink:var(--reports-ink);--tile-icon:var(--reports-icon)}
 .classroom-tool{grid-area:classroom;--tile:var(--classroom);--tile-ink:var(--classroom-ink);--tile-icon:var(--classroom-icon)}
+.books-tool{grid-area:books;--tile:var(--books);--tile-ink:var(--books-ink);--tile-icon:var(--books-icon)}
 .tool{display:flex;align-items:center;gap:16px;min-height:112px;min-width:0;padding:20px 24px;border-radius:24px;text-decoration:none;color:var(--tile-ink);background:var(--tile);position:relative}
-.timetable-tool{flex-direction:column;justify-content:space-between;align-items:flex-start;padding:28px;gap:24px;border-radius:32px 24px 24px 32px}
+.timetable-tool{border-radius:24px}
 .tile-icon{width:52px;height:52px;display:grid;place-items:center;flex:0 0 52px;border-radius:50%;background:var(--tile-icon);color:var(--tile-ink)}
-.timetable-tool .tile-icon{width:72px;height:72px;flex:0 0 72px;border-radius:24px}
+.timetable-tool .tile-icon{border-radius:18px}
 .tile-icon svg,#install-title svg,#installApp svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
-.timetable-tool .tile-icon svg{width:38px;height:38px}
+
 .tool-label{flex:1;min-width:0}
-.timetable-tool .tool-label{flex:0;width:100%;padding-inline-end:28px}
+
 .tool h3{margin:0;font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.015em;overflow-wrap:anywhere}
-.timetable-tool h3{font-size:26px}
+
 .tool-arrow{width:24px;height:24px;flex:0 0 24px;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.timetable-tool .tool-arrow{position:absolute;inset-inline-end:28px;inset-block-end:28px}
+
 .report-date{margin:4px 0 0;font-size:14px;line-height:1.4;font-variant-numeric:tabular-nums;color:var(--tile-ink);overflow-wrap:anywhere}
 .tool:active{outline:2px solid currentColor;outline-offset:-3px}
 @media(hover:hover) and (pointer:fine){.tool:hover h3{text-decoration:underline;text-underline-offset:4px}.tool:hover .tool-arrow{transform:translateX(2px)}}
@@ -93,7 +94,7 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
  h1{font-size:24px}
  .workspace-art{width:108px;max-width:35%}
  .section-title{font-size:16px}
- .tools{grid-template-columns:minmax(0,1fr);grid-template-areas:"timetable" "reports";gap:8px}
+ .tools{grid-template-columns:minmax(0,1fr);grid-template-areas:"timetable" "reports" "books";gap:8px}
  .tool,.timetable-tool{min-height:88px;padding:16px;gap:12px;flex-direction:row;align-items:center;justify-content:flex-start;border-radius:20px}
  .tool h3,.timetable-tool h3{font-size:16px}
  .tile-icon,.timetable-tool .tile-icon{width:48px;height:48px;flex:0 0 48px;border-radius:16px}
@@ -117,8 +118,6 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
 @media(min-width:768px) and (hover:hover),(min-width:768px) and (pointer:fine),(min-width:768px) and (pointer:none),(min-width:1025px){
  .workspace-heading{min-height:152px;padding-block:16px;margin-bottom:24px}
  .workspace-art{width:264px}
- .timetable-tool{justify-content:center;gap:14px}
- .timetable-tool .tool-arrow{inset-block-end:auto;top:50%;translate:0 -50%}
  .info-card{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;row-gap:4px;align-items:center;max-width:none;margin-top:24px;padding:0;background:transparent;border-radius:0}
  .info-card h2{grid-column:1;grid-row:1;margin:0}
  .info-card p{grid-column:1;grid-row:2;margin:0}

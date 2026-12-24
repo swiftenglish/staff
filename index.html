@@ -66,6 +66,7 @@
 })();
   </script>
   <link rel="stylesheet" href="styles.css?v=29">
+  <link rel="stylesheet" href="dashboard.css?v=1">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
 </head>
@@ -88,9 +89,18 @@
         </div>
     </div>
   </header>
-  <main class="shell" id="workspace">
+  <main class="shell dashboard-layout" id="workspace">
+    <nav class="dashboard-nav" aria-label="Portal navigation">
+      <span class="nav-heading">Workspace</span>
+      <a href="#workspace" aria-current="page">Dashboard</a>
+      <a href="https://swiftenglish.github.io/timetable/">Timetable</a>
+      <a href="https://swiftenglish.github.io/reports-v3/">Progress reports</a>
+      <a href="https://swiftenglish.github.io/resources/">Swift Books</a>
+      <a href="https://swiftenglish.github.io/classroom/">Whiteboard</a>
+    </nav>
+  <div class="dashboard-content">
     <div class="workspace-heading">
-      <h1>Staff Portal</h1>
+      <div><h1>Teacher dashboard</h1><p class="dashboard-intro">Your Swift English teaching tools, together in one place.</p></div>
       <svg xmlns="http://www.w3.org/2000/svg" class="workspace-art" width="320" height="144" viewBox="0 0 320 144" fill="none" aria-hidden="true" focusable="false">
 <path d="M49 32Q97 22 160 55Q223 22 271 32V120Q218 109 160 137Q102 109 49 120Z" fill="var(--art-back, #a9c5ec)"/>
 <g class="signature-dialogue"><path d="M60 14Q110 9 160 40Q210 9 260 14V107Q213 103 160 126Q107 103 60 107Z" fill="var(--art-front, #ffffff)"/>
@@ -98,8 +108,22 @@
 <path d="M215 17V55L227 47L239 55V14" fill="var(--art-accent, #b74b3d)"/></g>
 </svg>
     </div>
+    <section class="dashboard-highlights" aria-label="Teaching overview">
+      <article class="dashboard-panel">
+        <span class="eyebrow">Teaching day</span>
+        <h2>Your timetable</h2>
+        <p>View today's lessons, groups and rooms in Swift Timetable.</p>
+        <a href="https://swiftenglish.github.io/timetable/">Open timetable →</a>
+      </article>
+      <article class="dashboard-panel">
+        <span class="eyebrow">Reporting</span>
+        <h2>Progress reports</h2>
+        <p>Open Reports to check and complete your current reporting work.</p>
+        <a href="https://swiftenglish.github.io/reports-v3/">Open progress reports →</a>
+      </article>
+    </section>
     <section aria-labelledby="appsTitle" class="tools-section">
-      <h2 class="section-title" id="appsTitle">Teaching applications</h2>
+      <h2 class="section-title" id="appsTitle">Quick access</h2>
       <div class="tools">
         <a class="tool timetable-tool" href="https://swiftenglish.github.io/timetable/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></svg></span>
@@ -132,7 +156,15 @@
       </form>
       <p class="search-privacy" id="searchPrivacy">Do not enter confidential student information in Google searches.</p>
     </section>
+  </div>
   </main>
+  <nav class="bottom-navigation" aria-label="Mobile navigation">
+    <a href="#workspace" aria-current="page">Dashboard</a>
+    <a href="https://swiftenglish.github.io/timetable/">Timetable</a>
+    <a href="https://swiftenglish.github.io/reports-v3/">Reports</a>
+    <a href="https://swiftenglish.github.io/resources/">Books</a>
+    <a href="https://swiftenglish.github.io/classroom/">More tools</a>
+  </nav>
   <section class="info-section" aria-label="Installation">
       <div class="info-card" id="installPanel" hidden aria-labelledby="install-title">
         <h2 id="install-title"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Install Swift Staff</h2><p>Add the portal to your home screen or desktop.</p>

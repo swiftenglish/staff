@@ -26,3 +26,7 @@ Mode: Operate. Version B selected by the user. Task-first launchers, not a marke
 ## Desktop density refinement
 - On non-compact layouts, the masthead minimum height is 152px, with 16px block padding and a 264px open-book illustration. The desktop launchers use horizontally aligned icons, titles and chevrons.
 - Desktop installation uses an unboxed utility row with an outlined native installation button and existing instructions. The installed/standalone hiding and browser-specific fallback instructions are unchanged. The compact/touch-first layout retains full-width rows, with Swift Books included.
+
+## Swift motion standards
+
+See MOTION.md for Swift Motion Design System v1.0. The portal uses 120ms press feedback, 200ms search border transitions and a 300ms book entrance. Reduced motion retains static focus and active feedback. The theme palette and brand logo switch together without intermediate colour interpolation. Native controls, navigation, layout and application logic are unchanged.

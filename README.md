@@ -31,7 +31,7 @@ The teaching application links remain native anchors. The date request never blo
 
 Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and two-column teaching-app grid, with distinct blue, violet, warm amber and green launcher surfaces. Compact and touch-first screens show Timetable, Progress reports and Swift Books. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
 
-The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and colour transitions are enabled only when reduced motion is not requested. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and existing application destinations are unchanged. No new accounts, trackers or dependencies are added.
+The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and optional interaction transitions are enabled only when reduced motion is not requested. The light/dark palette and matching logo switch together without colour interpolation. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and existing application destinations are unchanged. No new accounts, trackers or dependencies are added.
 
 ## Performance
 
@@ -46,3 +46,5 @@ The dark header and theme selector use #1e285b, the existing navy logo asset's b
 The appearance control uses a mode-specific SVG icon and compact native select, with an accessible Theme label. The Progress reports row reserves its minimum height rather than adding blank space beneath the date, allowing the title and date to centre together. All previous links, colour preferences, status-bar metadata, and report/search/install behaviours remain intact.
 
 Desktop density refinement: smaller masthead and book, vertically centred Timetable content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.
+
+See MOTION.md for Swift Motion Design System v1.0 and the Staff Portal's first implementation. No motion library or new runtime dependency is used.

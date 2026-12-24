@@ -1,4 +1,4 @@
-# Swift Motion Design System v1.0
+# Swift Motion Design System v1.1
 
 Shared guidance for Swift staff and educational web applications. First implementation: Staff Portal. Motion is independent of the selected visual style. Adopt primitives locally; no shared CDN, framework or service is required.
 
@@ -6,12 +6,13 @@ Shared guidance for Swift staff and educational web applications. First implemen
 
 | CSS token | Default | Purpose |
 | --- | --- | --- |
-| `--swift-motion-feedback` | 120ms | Press, small icon response |
-| `--swift-motion-state` | 200ms | Component state changes |
-| `--swift-motion-entrance` | 300ms | Meaningful entrance or continuity |
+| `--swift-motion-feedback` | 100ms | Press, small icon response |
+| `--swift-motion-state` | 160ms | Component state changes |
+| `--swift-motion-menu` | 180ms | Origin-aware menus |
+| `--swift-motion-entrance` | 220ms | Meaningful entrance or continuity |
 | `--swift-motion-ease` | cubic-bezier(.16,1,.3,1) | Restrained deceleration |
 
-Use 100–150ms for immediate feedback, 180–250ms for routine transitions, 250–350ms for larger transitions. These durations never delay the action. Prefer native CSS, finite keyframes, transform and opacity. Keep pointer targets stationary; animate children where practical. Do not animate layout dimensions, use transition: all, or add motion dependencies without a demonstrated requirement.
+Use 100ms for immediate feedback, 160ms for routine state transitions, 180ms for menus and 220ms for panels and dialogs. These durations never delay the action. Prefer native CSS, finite keyframes, transform and opacity. Keep pointer targets stationary; animate children where practical. Do not animate layout dimensions, use transition: all, or add motion dependencies without a demonstrated requirement.
 
 ## Accessibility and state
 
@@ -38,13 +39,13 @@ Use 100–150ms for immediate feedback, 180–250ms for routine transitions, 250
 
 ## Staff Portal implementation
 
-- Open-book entrance: 300ms, 4px translation, restrained opacity; visible default.
+- Open-book entrance: 220ms, 4px translation, restrained opacity; visible default.
 - Launcher icons compress to 94% on press while links remain stationary. Fine-pointer arrow response is 2px.
-- Enabled buttons compress to 98% on press; disabled buttons retain existing state.
+- Enabled buttons retain stationary hit targets and display an inset press outline; disabled buttons retain existing state.
 - Theme icon press response; palette and logo change together. Native picker unchanged.
 - Search focus retains existing input focus indication and adds a visible form outline; border transition is optional.
 - No changes to report fetching, installation logic, search submission, app routes, device visibility or theme persistence.
 
 ## Release checklist
 
-Verify keyboard, touch and pointer input; reduced motion; light/dark and no-JavaScript defaults; 320/390px mobile and 768/1280px desktop reflow; focus/active/disabled states; real loading/error outcomes. Check native activation does not wait for motion. Distinguish source checks, isolated component tests and live runtime tests. Each other Swift application requires its own inspection and targeted implementation before adoption.
+Verify keyboard, touch and pointer input; reduced motion; light/dark and no-JavaScript defaults; 320/390px mobile and 768/1280px desktop reflow; focus/active/disabled states; real loading/error outcomes. Check native activation does not wait for motion. Distinguish source checks, isolated component tests and live runtime tests. Each Swift application requires its own inspection and targeted implementation before adoption. Keep generated private/public source pairs in sync, version cached assets, and require review and runtime verification before deployment.

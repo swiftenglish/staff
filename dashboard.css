@@ -1,0 +1,49 @@
+
+/* Dashboard Phase 1: non-personalised navigation and quick access. */
+.dashboard-layout{display:grid;grid-template-columns:208px minmax(0,1fr);gap:30px;align-items:start}
+.dashboard-content{min-width:0}
+.dashboard-nav{position:sticky;top:24px;padding-top:10px;display:grid;gap:5px}
+.dashboard-nav .nav-heading{padding:10px 12px;color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.dashboard-nav a{min-height:48px;display:flex;align-items:center;padding:11px 14px;border-radius:12px;color:var(--ink);font-weight:600;font-size:14px;text-decoration:none}
+.dashboard-nav a[aria-current="page"]{background:var(--selection);color:var(--primary)}
+.dashboard-nav a:not([aria-current]):hover{background:var(--surface)}
+.dashboard-content .workspace-heading{min-height:128px;margin-bottom:20px;padding:24px 28px;border-radius:18px}
+.dashboard-content .workspace-art{width:160px}
+.dashboard-content h1{font-size:clamp(25px,3vw,34px)}
+.dashboard-intro{margin:8px 0 0;color:var(--hero-ink);font-size:14px;max-width:48ch}
+.dashboard-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 26px}
+.dashboard-panel{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+.dashboard-panel .eyebrow{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.dashboard-panel h2{font-size:18px;line-height:1.35;margin:8px 0}
+.dashboard-panel p{font-size:13px;color:var(--muted);margin:0 0 16px}
+.dashboard-panel a{font-size:14px;font-weight:600;color:var(--primary);text-underline-offset:3px}
+.dashboard-content .tools{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"timetable reports" "books classroom"}
+.dashboard-content .tool{min-height:100px;padding:16px;border-radius:16px;gap:12px}
+.dashboard-content .tile-icon{width:44px;height:44px;flex-basis:44px;border-radius:13px}
+.dashboard-content .tool h3{font-size:15px}
+.dashboard-content .tool-arrow{width:18px;flex-basis:18px}
+.dashboard-content .section-title{font-size:17px}
+.dashboard-content .search-section{margin-top:22px}
+.bottom-navigation{display:none}
+@media(max-width:767px),(max-width:1024px) and (hover:none) and (pointer:coarse){
+ .dashboard-layout{display:block}
+ .dashboard-nav{display:none}
+ .dashboard-content .workspace-heading{min-height:100px;padding:18px;margin-bottom:16px;border-radius:16px}
+ .dashboard-content .workspace-art{display:none}
+ .dashboard-content h1{font-size:24px}
+ .dashboard-highlights{grid-template-columns:1fr;gap:10px;margin-bottom:24px}
+ .dashboard-panel{padding:16px}
+ .dashboard-panel h2{font-size:16px}
+ .dashboard-content .tools{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"timetable reports" "books classroom";gap:10px}
+ .dashboard-content .desktop-only{display:flex!important}
+ .dashboard-content .tool{min-height:116px;flex-direction:column;justify-content:center;align-items:flex-start;padding:14px;gap:9px}
+ .dashboard-content .tile-icon{width:42px;height:42px;flex:0 0 42px}
+ .dashboard-content .tool h3{font-size:14px}
+ .dashboard-content .tool-arrow{display:none}
+ .dashboard-content .report-date{font-size:11px}
+ .bottom-navigation{position:fixed;z-index:10;inset:auto 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--surface);border-top:1px solid var(--line);padding:6px max(4px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(4px,env(safe-area-inset-left))}
+ .bottom-navigation a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 2px;color:var(--muted);font-weight:600;font-size:clamp(9px,2.4vw,12px);text-align:center;text-decoration:none;border-radius:10px}
+ .bottom-navigation a[aria-current="page"]{background:var(--selection);color:var(--primary)}
+ footer.shell{padding-bottom:calc(95px + env(safe-area-inset-bottom))}
+}
+@media(max-width:350px){.dashboard-content .tools{grid-template-columns:1fr;grid-template-areas:"timetable" "reports" "books" "classroom"}.dashboard-content .tool{min-height:70px;flex-direction:row;align-items:center}}

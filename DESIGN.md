@@ -33,4 +33,4 @@ See MOTION.md for Swift Motion Design System v1.1. The portal uses 100ms press f
 
 ## Swift Design System v2.0
 
-See DESIGN-SYSTEM.md for the ecosystem standard. Local CSS tokens retain approved sizes and spacing; all desktop launcher icons now use the same 52px rounded-square container (18px radius), matching the existing compact family. Press feedback remains visible with reduced motion and keyboard focus is retained on active launchers. Portal layout, source colours, native controls and functionality are unchanged.
+See DESIGN-SYSTEM.md for the ecosystem standard. Local CSS tokens retain approved sizes and spacing; all desktop launcher icons now use the same 52px rounded-square container (18px radius), matching the existing compact family. Press feedback remains visible with reduced motion and keyboard focus is retained on active launchers and buttons. Portal layout, source colours, native controls and functionality are unchanged.

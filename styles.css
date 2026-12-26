@@ -78,7 +78,8 @@ h1{font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.15;letter-spacin
 .search-privacy{margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.5;max-width:65ch;overflow-wrap:anywhere}
 button{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--primary);color:var(--on-primary);font:inherit;font-weight:600;font-size:14px;min-height:var(--swift-target);border:0;border-radius:24px;padding:10px 20px;cursor:pointer}
 button:disabled{opacity:.55;cursor:default}
-button:active:not(:disabled){background:var(--primary-active);outline:2px solid currentColor;outline-offset:-3px}
+button:active:not(:disabled){background:var(--primary-active)}
+button:active:not(:disabled):not(:focus-visible){outline:2px solid currentColor;outline-offset:-3px}
 @media(hover:hover) and (pointer:fine){button:hover:not(:disabled){background:var(--primary-hover)}}
 .google-search .search-submit{flex:0 0 auto;justify-content:center;min-width:88px;min-height:var(--swift-target);margin:0;padding-inline:20px}
 .info-card{max-width:65ch;margin-top:24px;padding:20px 24px;background:var(--surface);border-radius:20px}

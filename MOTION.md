@@ -39,10 +39,10 @@ Use 100ms for immediate feedback, 160ms for routine state transitions, 180ms for
 
 ## Staff Portal implementation
 
-- Open-book entrance: 220ms, 4px translation, restrained opacity; visible default.
+- The current abstract masthead artwork is static. The previous open-book entrance was removed.
 - Launcher icons compress to 94% on press while links remain stationary. Fine-pointer arrow response is 2px.
 - Enabled buttons retain stationary hit targets and display an inset press outline; disabled buttons retain existing state.
-- Theme icon press response; palette and logo change together. Native picker unchanged.
+- Theme icon press response; the palette changes without interpolation, while the navy header and logo remain constant. Native picker retained.
 - Search focus retains existing input focus indication and adds a visible form outline; border transition is optional.
 - No changes to report fetching, installation logic, search submission, app routes, device visibility or theme persistence.
 

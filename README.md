@@ -15,7 +15,7 @@ Teacher-facing destinations were selected from the existing public `timetable`, 
 
 ## Maintenance
 
-Change application links in `index.html`. Update the default report date only in `reports-v3/index.html` (the `input#date[type=date]` value). The portal reads that public same-origin HTML with credentials omitted, using an inert template, with a five-second request deadline. It shows a checking state and a plain-language fallback directing staff to Reports if the source cannot be read or is invalid. The fallback also works without JavaScript. The report date is not a submission deadline. The header uses the official Swift English School logo from the existing reports app, matching the supplied school logo. The favicon and 180, 192 and 512 px app icons retain the supplied navy square logo. The header uses the original white-background school logo in light mode and the existing 512 px navy logo in dark mode, with surplus outer background cropped by CSS. The reports app's public date input is the source of truth; no changes to authentication or other existing app functionality are needed.
+Change application links in `index.html`. Update the default report date only in `reports-v3/index.html` (the `input#date[type=date]` value). The portal reads that public same-origin HTML with credentials omitted, using an inert template, with a five-second request deadline. It shows a checking state and a plain-language fallback directing staff to Reports if the source cannot be read or is invalid. The fallback also works without JavaScript. The report date is not a submission deadline. The header uses the official Swift English School logo from the existing reports app, matching the supplied school logo. The favicon and 180, 192 and 512 px app icons retain the supplied navy square logo. The header uses the existing 512 px navy logo in both appearances, with surplus outer background cropped by CSS. The reports app's public date input is the source of truth; no changes to authentication or other existing app functionality are needed.
 
 Teaching applications lead the homepage in both visual and keyboard order. Google web search sits below them and spans the available content width on desktop and mobile, and displays its confidentiality guidance next to the input. Installation remains secondary. Search terms are trimmed before submission, and whitespace-only terms are rejected. Search terms are sent to Google only on submission; the portal does not collect or store them. Results open in a separate browsing context, subject to browser behaviour. Staff should not search for confidential student information.
 
@@ -31,7 +31,7 @@ The teaching application links remain native anchors. The date request never blo
 
 Version B uses a Material 3 Expressive-inspired visual system: a compact toolbar, shaped tonal masthead and two-column teaching-app grid, with distinct blue, violet, warm amber and green launcher surfaces. Compact and touch-first screens show Timetable, Progress reports and Swift Books. Classroom Whiteboard remains desktop-only. The official logo, self-hosted Montserrat and Light, Dark and System preferences remain unchanged. Theme choices apply only to this portal.
 
-The inline open-book illustration is theme-aware and scales down on compact screens. Its single brief entrance and optional interaction transitions are enabled only when reduced motion is not requested. The light/dark palette and matching logo switch together without colour interpolation. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and existing application destinations are unchanged. No new accounts, trackers or dependencies are added.
+The static abstract masthead artwork scales down on compact screens. Optional interaction transitions are enabled only when reduced motion is not requested. The light/dark palette switches without colour interpolation; the header and logo remain navy. Native keyboard focus, 48px controls and safe-area padding are retained. The official logo and existing application destinations are unchanged. No new accounts, trackers or dependencies are added.
 
 ## Performance
 
@@ -39,13 +39,13 @@ The theme bootstrap is inline in the HTML head; the 600-weight font is preloaded
 
 See DESIGN.md for the current interface system. The previous visual revisions remain available in Git history.
 
-Browser theme-colour metadata tracks the resolved appearance where the browser supports runtime changes; without JavaScript it follows system colour preference where supported. The manifest's static branded launch colour and app icons are unchanged. Version B's compact toolbar and masthead are shorter; the native theme selector remains at least 48px and the dark Reports surface uses a more muted violet. No application, search or installation logic changes.
+Browser theme-colour metadata is navy in both appearances, including without JavaScript. The manifest's static branded launch colour and app icons are unchanged. Version B's compact toolbar and masthead are shorter; the native theme selector remains at least 48px and the dark Reports surface uses a more muted violet. No application, search or installation logic changes.
 
-The dark header and theme selector use #1e285b, the existing navy logo asset's background colour, also reflected in theme-colour metadata. Dark logo cropping is relaxed and its container is square-cornered so the wordmark blends into the header. Light mode and the rest of the interface retain their existing colours.
+The dark header and theme selector use #1e285b, the existing navy logo asset's background colour, also reflected in theme-colour metadata. Dark logo cropping is relaxed and its container is square-cornered so the wordmark blends into the header. The navy header is now shared by light and dark modes.
 
 The appearance control uses a mode-specific SVG icon and compact native select, with an accessible Theme label. The Progress reports row reserves its minimum height rather than adding blank space beneath the date, allowing the title and date to centre together. All previous links, colour preferences, status-bar metadata, and report/search/install behaviours remain intact.
 
-Desktop density refinement: smaller masthead and book, horizontally aligned launcher content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.
+Desktop density refinement: smaller masthead and artwork, horizontally aligned launcher content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.
 
 See MOTION.md for Swift Motion Design System v1.1 and the Staff Portal's first implementation. No motion library or new runtime dependency is used.
 
@@ -56,3 +56,15 @@ The compact portal uses a navy masthead, two-column Timetable/Swift Books launch
 
 ## Mobile density polish
 Compact native appearance picker, unified navy, abstract brand-inspired artwork, shorter launcher surfaces, quieter search and hash-based shortcut selection. Report date and all existing routes remain unchanged. Device QA pending.
+
+## Regression tests (development only)
+
+The GitHub Actions browser QA workflow runs the checked-out portal in Chromium using Python Playwright, without accessing live Swift applications. Fixtures supply synthetic report dates and intercept Google search. No runtime dependency, production data or credentials are required.
+
+```sh
+python -m pip install playwright==1.57.0
+python -m playwright install --with-deps chromium
+python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+Set CHROMIUM_PATH to an installed Chromium executable if needed. Review the Actions job output before merging. Browser tests do not establish iOS installation support or live-site availability. Broad CSS consolidation is deliberately deferred until the regression suite has a verified passing baseline.

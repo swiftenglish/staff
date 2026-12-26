@@ -50,3 +50,6 @@ Desktop density refinement: smaller masthead and book, horizontally aligned laun
 See MOTION.md for Swift Motion Design System v1.1 and the Staff Portal's first implementation. No motion library or new runtime dependency is used.
 
 See DESIGN-SYSTEM.md for Swift Design System v2.0. The portal implements the local spacing, type, geometry and target-size tokens; other apps adopt the standard independently. No shared runtime stylesheet or new dependency is required.
+
+## Mobile workspace refresh
+The compact portal uses a navy masthead, two-column Timetable/Swift Books launchers, a full-width Progress reports launcher, and a fixed four-link shortcut bar. The official navy logo and header are used in both appearances. No authentication or personal data is added. Existing links, desktop-only classroom visibility, report-date fetching, search and installation remain unchanged. Browser/device validation is still required.

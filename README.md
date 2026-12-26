@@ -53,3 +53,6 @@ See DESIGN-SYSTEM.md for Swift Design System v2.0. The portal implements the loc
 
 ## Mobile workspace refresh
 The compact portal uses a navy masthead, two-column Timetable/Swift Books launchers, a full-width Progress reports launcher, and a fixed four-link shortcut bar. The official navy logo and header are used in both appearances. No authentication or personal data is added. Existing links, desktop-only classroom visibility, report-date fetching, search and installation remain unchanged. Browser/device validation is still required.
+
+## Mobile density polish
+Compact native appearance picker, unified navy, abstract brand-inspired artwork, shorter launcher surfaces, quieter search and hash-based shortcut selection. Report date and all existing routes remain unchanged. Device QA pending.

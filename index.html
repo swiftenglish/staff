@@ -65,7 +65,7 @@
   });
 })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=32">
+  <link rel="stylesheet" href="styles.css?v=33">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
 </head>
@@ -90,12 +90,11 @@
   </header>
   <main class="shell" id="workspace">
     <div class="workspace-heading">
-      <div class="workspace-copy"><p class="workspace-kicker">SWIFT ENGLISH SCHOOL</p><h1>Staff Portal</h1><p class="workspace-subtitle">Your teaching tools, together.</p></div>
-      <svg xmlns="http://www.w3.org/2000/svg" class="workspace-art" width="320" height="144" viewBox="0 0 320 144" fill="none" aria-hidden="true" focusable="false">
-<path d="M49 32Q97 22 160 55Q223 22 271 32V120Q218 109 160 137Q102 109 49 120Z" fill="var(--art-back, #a9c5ec)"/>
-<g class="signature-dialogue"><path d="M60 14Q110 9 160 40Q210 9 260 14V107Q213 103 160 126Q107 103 60 107Z" fill="var(--art-front, #ffffff)"/>
-<path d="M160 40V125M80 40Q110 41 140 57M80 56Q110 57 140 72M80 73Q110 74 140 89M180 57Q210 41 240 40M180 73Q210 57 240 56M180 89Q210 74 226 73" fill="none" stroke="var(--art-front-ink, #284575)" stroke-width="4" stroke-linecap="round"/>
-<path d="M215 17V55L227 47L239 55V14" fill="var(--art-accent, #b74b3d)"/></g>
+      <div class="workspace-copy"><h1>Staff Portal</h1><p class="workspace-subtitle">Your teaching tools, together.</p></div>
+      <svg class="workspace-art" viewBox="0 0 160 112" width="160" height="112" fill="none" aria-hidden="true" focusable="false">
+<path d="M12 82C48 43 90 23 148 17C102 36 70 60 49 90L12 82Z" fill="#ffffff" opacity=".92"/>
+<path d="M39 96C75 59 109 40 150 35C119 51 98 72 83 99L39 96Z" fill="#e1e9fa" opacity=".72"/>
+<path d="M73 105C98 79 124 64 154 57L135 103L73 105Z" fill="#d65c4d"/>
 </svg>
     </div>
     <section id="applications" aria-labelledby="appsTitle" class="tools-section">
@@ -107,12 +106,12 @@
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool books-tool" href="https://swiftenglish.github.io/resources/">
-          <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5.5C9.4 3.8 6.1 3.4 3 4.5v15c3.1-1.1 6.4-.7 9 1 2.6-1.7 5.9-2.1 9-1v-15c-3.1-1.1-6.4-.7-9 1ZM12 5.5v15"/></svg></span>
+          <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9" y="4" width="5" height="16" rx="1"/><path d="m16 5 4-1 4 15-4 1zM4 8h3m3 8h3"/></svg></span>
           <div class="tool-label"><h3>Swift Books</h3></div>
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool reports-tool" id="reportsLink" aria-labelledby="reportsTitle" aria-describedby="reportDate" href="https://swiftenglish.github.io/reports-v3/">
-          <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h6"/></svg></span>
+          <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 16v-3m4 3V9m4 7V6M8 18h8"/></svg></span>
           <div class="tool-label"><h3 id="reportsTitle">Progress reports</h3><p class="report-date" id="reportDate" role="status">Check the default date in Reports.</p></div>
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
@@ -142,10 +141,24 @@
   </section>
   <footer class="shell">For school staff only.</footer>
 <nav class="mobile-nav" aria-label="Portal shortcuts">
-<a href="#workspace"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></a>
+<a class="nav-home" href="#workspace" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/></svg><span>Home</span></a>
 <a href="https://swiftenglish.github.io/timetable/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg><span>Timetable</span></a>
 <a href="#applications"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Apps</span></a>
 <a href="#web-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a>
 </nav>
+<script>
+(() => {
+  const links = Array.from(document.querySelectorAll('.mobile-nav a[href^="#"]'));
+  function updateCurrent() {
+    const target = ['#applications', '#web-search'].includes(location.hash) ? location.hash : '#workspace';
+    links.forEach(link => {
+      if (link.getAttribute('href') === target) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('hashchange', updateCurrent);
+  updateCurrent();
+})();
+</script>
 </body>
 </html>

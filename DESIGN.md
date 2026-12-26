@@ -29,4 +29,8 @@ Mode: Operate. Version B selected by the user. Task-first launchers, not a marke
 
 ## Swift motion standards
 
-See MOTION.md for Swift Motion Design System v1.0. The portal uses 120ms press feedback, 200ms search border transitions and a 300ms book entrance. Reduced motion retains static focus and active feedback. The theme palette and brand logo switch together without intermediate colour interpolation. Native controls, navigation, layout and application logic are unchanged.
+See MOTION.md for Swift Motion Design System v1.1. The portal uses 100ms press feedback, 160ms search border transitions and a 220ms book entrance. Reduced motion retains static focus and active feedback. The theme palette and brand logo switch together without intermediate colour interpolation. Native controls, navigation, layout and application logic are unchanged.
+
+## Swift Design System v2.0
+
+See DESIGN-SYSTEM.md for the ecosystem standard. Local CSS tokens retain approved sizes and spacing; all desktop launcher icons now use the same 52px rounded-square container (18px radius), matching the existing compact family. Press feedback remains visible with reduced motion and keyboard focus is retained on active launchers. Portal layout, source colours, native controls and functionality are unchanged.

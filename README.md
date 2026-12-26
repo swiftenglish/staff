@@ -45,6 +45,8 @@ The dark header and theme selector use #1e285b, the existing navy logo asset's b
 
 The appearance control uses a mode-specific SVG icon and compact native select, with an accessible Theme label. The Progress reports row reserves its minimum height rather than adding blank space beneath the date, allowing the title and date to centre together. All previous links, colour preferences, status-bar metadata, and report/search/install behaviours remain intact.
 
-Desktop density refinement: smaller masthead and book, vertically centred Timetable content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.
+Desktop density refinement: smaller masthead and book, horizontally aligned launcher content, and compact unboxed installation utility with the existing install button and browser-specific instructions. All changes are scoped to desktop layouts; compact/touch-first styles, theme palettes and application behaviour are unchanged.
 
-See MOTION.md for Swift Motion Design System v1.0 and the Staff Portal's first implementation. No motion library or new runtime dependency is used.
+See MOTION.md for Swift Motion Design System v1.1 and the Staff Portal's first implementation. No motion library or new runtime dependency is used.
+
+See DESIGN-SYSTEM.md for Swift Design System v2.0. The portal implements the local spacing, type, geometry and target-size tokens; other apps adopt the standard independently. No shared runtime stylesheet or new dependency is required.

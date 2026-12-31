@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1e285b" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#1e285b">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
@@ -30,9 +29,6 @@
     const resolved = preference === 'system' ? (media && media.matches ? 'dark' : 'light') : preference;
     document.documentElement.setAttribute('data-theme', resolved);
     document.documentElement.setAttribute('data-theme-preference', preference);
-    // Keep browser chrome aligned with the resolved appearance where supported.
-    const chromeColour = '#1e285b';
-    document.querySelectorAll('meta[name="theme-color"]').forEach(meta => meta.setAttribute('content', chromeColour));
     if (select) select.value = preference;
   }
   apply();
@@ -65,14 +61,16 @@
   });
 })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=33">
+  <link rel="stylesheet" href="styles.css?v=35">
   <script src="install.js?v=5" defer></script>
   <script src="portal.js?v=3" defer></script>
+  <script src="navigation.js?v=1" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#workspace">Skip to teaching applications</a>
   <header class="top">
     <div class="top-inner">
-      <div class="logo-plaque"><img class="logo logo-light" src="logo.png" width="333" height="235" alt="Swift English School"><img class="logo logo-dark" src="swift-blue-512.png" width="512" height="512" alt="Swift English School"></div>
+      <div class="logo-plaque"><img class="logo" src="swift-blue-512.png" width="512" height="512" alt="Swift English School"></div>
       <div class="theme-control" id="themeControl" hidden>
           <label class="sr-only" for="themeSelect">Theme</label>
           <svg class="theme-symbol" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
@@ -88,7 +86,7 @@
         </div>
     </div>
   </header>
-  <main class="shell" id="workspace">
+  <main class="shell" id="workspace" tabindex="-1">
     <div class="workspace-heading">
       <div class="workspace-copy"><h1>Staff Portal</h1><p class="workspace-subtitle">Your teaching tools, together.</p></div>
       <svg class="workspace-art" viewBox="0 0 160 112" width="160" height="112" fill="none" aria-hidden="true" focusable="false">
@@ -102,12 +100,12 @@
       <div class="tools">
         <a class="tool timetable-tool" href="https://swiftenglish.github.io/timetable/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2"/></svg></span>
-          <div class="tool-label"><h3>Timetable</h3></div>
+          <div class="tool-label"><h3>Timetable</h3><p class="tool-desc">Your week, today and free rooms</p></div>
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool books-tool" href="https://swiftenglish.github.io/resources/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9" y="4" width="5" height="16" rx="1"/><path d="m16 5 4-1 4 15-4 1zM4 8h3m3 8h3"/></svg></span>
-          <div class="tool-label"><h3>Swift Books</h3></div>
+          <div class="tool-label"><h3>Swift Books</h3><p class="tool-desc">Coursebooks, answer keys and audio</p></div>
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
         <a class="tool reports-tool" id="reportsLink" aria-labelledby="reportsTitle" aria-describedby="reportDate" href="https://swiftenglish.github.io/reports-v3/">
@@ -117,7 +115,7 @@
         </a>
         <a class="tool desktop-only classroom-tool" href="https://swiftenglish.github.io/classroom/">
           <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4M7 8h10M7 12h6"/></svg></span>
-          <div class="tool-label"><h3>Classroom Whiteboard</h3></div>
+          <div class="tool-label"><h3>Classroom Whiteboard</h3><p class="tool-desc">Build and present lessons on screen</p></div>
           <svg class="tool-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
         </a>
       </div>
@@ -146,19 +144,6 @@
 <a href="#applications"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Apps</span></a>
 <a href="#web-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><span>Search</span></a>
 </nav>
-<script>
-(() => {
-  const links = Array.from(document.querySelectorAll('.mobile-nav a[href^="#"]'));
-  function updateCurrent() {
-    const target = ['#applications', '#web-search'].includes(location.hash) ? location.hash : '#workspace';
-    links.forEach(link => {
-      if (link.getAttribute('href') === target) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
-  }
-  window.addEventListener('hashchange', updateCurrent);
-  updateCurrent();
-})();
-</script>
+
 </body>
 </html>
